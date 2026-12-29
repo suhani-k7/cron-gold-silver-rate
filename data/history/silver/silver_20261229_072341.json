@@ -1,0 +1,6408 @@
+{
+  "generated_at": "2026-12-29T07:23:41.927496+05:30",
+  "rates": [
+    {
+      "metal": "Silver",
+      "city": "Ahmedabad",
+      "url": "https://www.policybazaar.com/silver-rate/ahmedabad/",
+      "fetched_at": "2026-12-29T07:26:17.369033+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Ahmedabad",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Ahmednagar",
+      "url": "https://www.policybazaar.com/silver-rate/ahmednagar/",
+      "fetched_at": "2026-12-29T07:26:17.687292+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Ahmednagar",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Ayodhya",
+      "url": "https://www.policybazaar.com/silver-rate/ayodhya/",
+      "fetched_at": "2026-12-29T07:26:19.041005+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Ayodhya",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Balangir",
+      "url": "https://www.policybazaar.com/silver-rate/balangir/",
+      "fetched_at": "2026-12-29T07:26:19.065135+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Balangir",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Balasore",
+      "url": "https://www.policybazaar.com/silver-rate/balasore/",
+      "fetched_at": "2026-12-29T07:26:19.668285+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Balasore",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Baripada",
+      "url": "https://www.policybazaar.com/silver-rate/baripada/",
+      "fetched_at": "2026-12-29T07:26:19.692825+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Baripada",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Berhampur",
+      "url": "https://www.policybazaar.com/silver-rate/berhampur/",
+      "fetched_at": "2026-12-29T07:26:20.190726+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Berhampur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Chhatarpur",
+      "url": "https://www.policybazaar.com/silver-rate/chhatarpur/",
+      "fetched_at": "2026-12-29T07:26:20.859079+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Chhatarpur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Chirala",
+      "url": "https://www.policybazaar.com/silver-rate/chirala/",
+      "fetched_at": "2026-12-29T07:26:20.896477+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Chirala",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Darjeeling",
+      "url": "https://www.policybazaar.com/silver-rate/darjeeling/",
+      "fetched_at": "2026-12-29T07:26:21.504816+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Darjeeling",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Dharamshala",
+      "url": "https://www.policybazaar.com/silver-rate/dharamshala/",
+      "fetched_at": "2026-12-29T07:26:22.442230+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Dharamshala",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Dispur",
+      "url": "https://www.policybazaar.com/silver-rate/dispur/",
+      "fetched_at": "2026-12-29T07:26:22.926588+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Dispur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Faridkot",
+      "url": "https://www.policybazaar.com/silver-rate/faridkot/",
+      "fetched_at": "2026-12-29T07:26:23.013364+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Faridkot",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Farrukhabad",
+      "url": "https://www.policybazaar.com/silver-rate/farrukhabad/",
+      "fetched_at": "2026-12-29T07:26:23.797228+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Farrukhabad",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Gangavathi",
+      "url": "https://www.policybazaar.com/silver-rate/gangavathi/",
+      "fetched_at": "2026-12-29T07:26:24.278360+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Gangavathi",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Gangtok",
+      "url": "https://www.policybazaar.com/silver-rate/gangtok/",
+      "fetched_at": "2026-12-29T07:26:24.512342+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Gangtok",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Ghaziabad",
+      "url": "https://www.policybazaar.com/silver-rate/ghaziabad/",
+      "fetched_at": "2026-12-29T07:26:24.985686+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Ghaziabad",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Gondia",
+      "url": "https://www.policybazaar.com/silver-rate/gondia/",
+      "fetched_at": "2026-12-29T07:26:25.086310+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Gondia",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Gudiyatham",
+      "url": "https://www.policybazaar.com/silver-rate/gudiyatham/",
+      "fetched_at": "2026-12-29T07:26:26.242704+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Gudiyatham",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Hazaribagh",
+      "url": "https://www.policybazaar.com/silver-rate/hazaribagh/",
+      "fetched_at": "2026-12-29T07:26:26.323898+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Hazaribagh",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Howrah",
+      "url": "https://www.policybazaar.com/silver-rate/howrah/",
+      "fetched_at": "2026-12-29T07:26:26.425260+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Howrah",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Itarsi",
+      "url": "https://www.policybazaar.com/silver-rate/itarsi/",
+      "fetched_at": "2026-12-29T07:26:26.774335+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Itarsi",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Jagtial",
+      "url": "https://www.policybazaar.com/silver-rate/jagtial/",
+      "fetched_at": "2026-12-29T07:26:27.359936+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Jagtial",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Jorhat",
+      "url": "https://www.policybazaar.com/silver-rate/jorhat/",
+      "fetched_at": "2026-12-29T07:26:27.793305+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Jorhat",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Kadiri",
+      "url": "https://www.policybazaar.com/silver-rate/kadiri/",
+      "fetched_at": "2026-12-29T07:26:28.514516+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Kadiri",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Kalyan",
+      "url": "https://www.policybazaar.com/silver-rate/kalyan/",
+      "fetched_at": "2026-12-29T07:26:28.615431+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Kalyan",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Kanchipuram",
+      "url": "https://www.policybazaar.com/silver-rate/kanchipuram/",
+      "fetched_at": "2026-12-29T07:26:29.172561+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Kanchipuram",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Kannur",
+      "url": "https://www.policybazaar.com/silver-rate/kannur/",
+      "fetched_at": "2026-12-29T07:26:29.680320+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Kannur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Kapurthala",
+      "url": "https://www.policybazaar.com/silver-rate/kapurthala/",
+      "fetched_at": "2026-12-29T07:26:29.683991+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Kapurthala",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Karaikudi",
+      "url": "https://www.policybazaar.com/silver-rate/karaikudi/",
+      "fetched_at": "2026-12-29T07:26:30.779768+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Karaikudi",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Karur",
+      "url": "https://www.policybazaar.com/silver-rate/karur/",
+      "fetched_at": "2026-12-29T07:26:30.835536+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 165.0,
+        "rate 8gm": 1320.0,
+        "rate 10gm": 1650.0,
+        "rate 100gm": 16500.0,
+        "rate 1000gm": 165000.0,
+        "cityName": "Karur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Kavali",
+      "url": "https://www.policybazaar.com/silver-rate/kavali/",
+      "fetched_at": "2026-12-29T07:26:31.444672+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Kavali",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Kavaratti",
+      "url": "https://www.policybazaar.com/silver-rate/kavaratti/",
+      "fetched_at": "2026-12-29T07:26:31.943768+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Kavaratti",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Kohima",
+      "url": "https://www.policybazaar.com/silver-rate/kohima/",
+      "fetched_at": "2026-12-29T07:26:33.055563+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Kohima",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Malappuram",
+      "url": "https://www.policybazaar.com/silver-rate/malappuram/",
+      "fetched_at": "2026-12-29T07:26:33.348083+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Malappuram",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Mangalagiri",
+      "url": "https://www.policybazaar.com/silver-rate/mangalagiri/",
+      "fetched_at": "2026-12-29T07:26:33.352733+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Mangalagiri",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Mirzapur",
+      "url": "https://www.policybazaar.com/silver-rate/mirzapur/",
+      "fetched_at": "2026-12-29T07:26:34.409161+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Mirzapur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Morbi",
+      "url": "https://www.policybazaar.com/silver-rate/morbi/",
+      "fetched_at": "2026-12-29T07:26:34.538521+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Morbi",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Nanded",
+      "url": "https://www.policybazaar.com/silver-rate/nanded/",
+      "fetched_at": "2026-12-29T07:26:35.166207+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Nanded",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Phagwara",
+      "url": "https://www.policybazaar.com/silver-rate/phagwara/",
+      "fetched_at": "2026-12-29T07:26:35.252409+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Phagwara",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Pimpri Chinchwad",
+      "url": "https://www.policybazaar.com/silver-rate/pimpri-chinchwad/",
+      "fetched_at": "2026-12-29T07:26:36.075295+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Pimpri Chinchwad",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Ramanathapuram",
+      "url": "https://www.policybazaar.com/silver-rate/ramanathapuram/",
+      "fetched_at": "2026-12-29T07:26:36.828397+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Ramanathapuram",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Sangli",
+      "url": "https://www.policybazaar.com/silver-rate/sangli/",
+      "fetched_at": "2026-12-29T07:26:36.924416+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Sangli",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Siddipet",
+      "url": "https://www.policybazaar.com/silver-rate/siddipet/",
+      "fetched_at": "2026-12-29T07:26:37.221281+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Siddipet",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Sivakasi",
+      "url": "https://www.policybazaar.com/silver-rate/sivakasi/",
+      "fetched_at": "2026-12-29T07:26:38.052910+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Sivakasi",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Trivandrum",
+      "url": "https://www.policybazaar.com/silver-rate/trivandrum/",
+      "fetched_at": "2026-12-29T07:26:38.631192+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Trivandrum",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Vapi",
+      "url": "https://www.policybazaar.com/silver-rate/vapi/",
+      "fetched_at": "2026-12-29T07:26:38.931514+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Vapi",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Vasai",
+      "url": "https://www.policybazaar.com/silver-rate/vasai/",
+      "fetched_at": "2026-12-29T07:26:38.933466+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Vasai",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Vijayapura",
+      "url": "https://www.policybazaar.com/silver-rate/vijayapura/",
+      "fetched_at": "2026-12-29T07:26:40.496506+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Vijayapura",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Punjab",
+      "url": "https://www.policybazaar.com/silver-rate/punjab/",
+      "fetched_at": "2026-12-29T07:26:40.538915+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Punjab",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Hyderabad",
+      "url": "https://www.policybazaar.com/silver-rate/hyderabad/",
+      "fetched_at": "2026-12-29T07:26:41.011337+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Hyderabad",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Bangalore",
+      "url": "https://www.policybazaar.com/silver-rate/bangalore/",
+      "fetched_at": "2026-12-29T07:26:41.267296+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Bangalore",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Mumbai",
+      "url": "https://www.policybazaar.com/silver-rate/mumbai/",
+      "fetched_at": "2026-12-29T07:26:41.934519+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Mumbai",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Gujarat",
+      "url": "https://www.policybazaar.com/silver-rate/gujarat/",
+      "fetched_at": "2026-12-29T07:26:42.338625+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Gujarat",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Bhubaneswar",
+      "url": "https://www.policybazaar.com/silver-rate/bhubaneswar/",
+      "fetched_at": "2026-12-29T07:26:42.515623+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Bhubaneswar",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Pondicherry",
+      "url": "https://www.policybazaar.com/silver-rate/pondicherry/",
+      "fetched_at": "2026-12-29T07:26:43.221149+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Pondicherry",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Goa",
+      "url": "https://www.policybazaar.com/silver-rate/goa/",
+      "fetched_at": "2026-12-29T07:26:43.611840+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Goa",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Kerala",
+      "url": "https://www.policybazaar.com/silver-rate/kerala/",
+      "fetched_at": "2026-12-29T07:26:43.777376+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Kerala",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Karnataka",
+      "url": "https://www.policybazaar.com/silver-rate/karnataka/",
+      "fetched_at": "2026-12-29T07:26:44.391052+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Karnataka",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Abohar",
+      "url": "https://www.policybazaar.com/silver-rate/abohar/",
+      "fetched_at": "2026-12-29T07:26:44.893946+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Abohar",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Adilabad",
+      "url": "https://www.policybazaar.com/silver-rate/adilabad/",
+      "fetched_at": "2026-12-29T07:26:45.481956+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Adilabad",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Adoni",
+      "url": "https://www.policybazaar.com/silver-rate/adoni/",
+      "fetched_at": "2026-12-29T07:26:45.706330+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Adoni",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Agartala",
+      "url": "https://www.policybazaar.com/silver-rate/agartala/",
+      "fetched_at": "2026-12-29T07:26:46.138202+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Agartala",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Agra",
+      "url": "https://www.policybazaar.com/silver-rate/agra/",
+      "fetched_at": "2026-12-29T07:26:46.217575+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 165.0,
+        "rate 8gm": 1320.0,
+        "rate 10gm": 1650.0,
+        "rate 100gm": 16500.0,
+        "rate 1000gm": 165000.0,
+        "cityName": "Agra",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Aizawl",
+      "url": "https://www.policybazaar.com/silver-rate/aizawl/",
+      "fetched_at": "2026-12-29T07:26:46.707165+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Aizawl",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Ajmer",
+      "url": "https://www.policybazaar.com/silver-rate/ajmer/",
+      "fetched_at": "2026-12-29T07:26:47.725213+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Ajmer",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Akola",
+      "url": "https://www.policybazaar.com/silver-rate/akola/",
+      "fetched_at": "2026-12-29T07:26:48.219912+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Akola",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Aligarh",
+      "url": "https://www.policybazaar.com/silver-rate/aligarh/",
+      "fetched_at": "2026-12-29T07:26:48.314157+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 165.0,
+        "rate 8gm": 1320.0,
+        "rate 10gm": 1650.0,
+        "rate 100gm": 16500.0,
+        "rate 1000gm": 165000.0,
+        "cityName": "Aligarh",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Allahabad",
+      "url": "https://www.policybazaar.com/silver-rate/allahabad/",
+      "fetched_at": "2026-12-29T07:26:48.470472+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Allahabad",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Alwar",
+      "url": "https://www.policybazaar.com/silver-rate/alwar/",
+      "fetched_at": "2026-12-29T07:26:48.644425+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Alwar",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Ambala",
+      "url": "https://www.policybazaar.com/silver-rate/ambala/",
+      "fetched_at": "2026-12-29T07:26:49.913016+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Ambala",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Ambarnath",
+      "url": "https://www.policybazaar.com/silver-rate/ambarnath/",
+      "fetched_at": "2026-12-29T07:26:49.947891+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Ambarnath",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Ambikapur",
+      "url": "https://www.policybazaar.com/silver-rate/ambikapur/",
+      "fetched_at": "2026-12-29T07:26:50.379266+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Ambikapur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Ambur",
+      "url": "https://www.policybazaar.com/silver-rate/ambur/",
+      "fetched_at": "2026-12-29T07:26:50.382905+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Ambur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Amravati",
+      "url": "https://www.policybazaar.com/silver-rate/amravati/",
+      "fetched_at": "2026-12-29T07:26:51.632453+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Amravati",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Amreli",
+      "url": "https://www.policybazaar.com/silver-rate/amreli/",
+      "fetched_at": "2026-12-29T07:26:51.866245+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Amreli",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Amritsar",
+      "url": "https://www.policybazaar.com/silver-rate/amritsar/",
+      "fetched_at": "2026-12-29T07:26:52.285051+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Amritsar",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Anand",
+      "url": "https://www.policybazaar.com/silver-rate/anand/",
+      "fetched_at": "2026-12-29T07:26:52.332882+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Anand",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Anantapur",
+      "url": "https://www.policybazaar.com/silver-rate/anantapur/",
+      "fetched_at": "2026-12-29T07:26:53.764480+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Anantapur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Asansol",
+      "url": "https://www.policybazaar.com/silver-rate/asansol/",
+      "fetched_at": "2026-12-29T07:26:53.813903+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Asansol",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Aurangabad",
+      "url": "https://www.policybazaar.com/silver-rate/aurangabad/",
+      "fetched_at": "2026-12-29T07:26:53.838463+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Aurangabad",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Badlapur",
+      "url": "https://www.policybazaar.com/silver-rate/badlapur/",
+      "fetched_at": "2026-12-29T07:26:54.587979+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Badlapur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Bagalkot",
+      "url": "https://www.policybazaar.com/silver-rate/bagalkot/",
+      "fetched_at": "2026-12-29T07:26:55.429060+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Bagalkot",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Bahadurgarh",
+      "url": "https://www.policybazaar.com/silver-rate/bahadurgarh/",
+      "fetched_at": "2026-12-29T07:26:55.637935+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Bahadurgarh",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Balurghat",
+      "url": "https://www.policybazaar.com/silver-rate/balurghat/",
+      "fetched_at": "2026-12-29T07:26:55.966793+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Balurghat",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Bankura",
+      "url": "https://www.policybazaar.com/silver-rate/bankura/",
+      "fetched_at": "2026-12-29T07:26:56.077512+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Bankura",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Bareilly",
+      "url": "https://www.policybazaar.com/silver-rate/bareilly/",
+      "fetched_at": "2026-12-29T07:26:56.984512+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Bareilly",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Barnala",
+      "url": "https://www.policybazaar.com/silver-rate/barnala/",
+      "fetched_at": "2026-12-29T07:26:57.182757+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Barnala",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Barshi",
+      "url": "https://www.policybazaar.com/silver-rate/barshi/",
+      "fetched_at": "2026-12-29T07:26:57.496872+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Barshi",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Batala",
+      "url": "https://www.policybazaar.com/silver-rate/batala/",
+      "fetched_at": "2026-12-29T07:26:57.504404+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Batala",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Bathinda",
+      "url": "https://www.policybazaar.com/silver-rate/bathinda/",
+      "fetched_at": "2026-12-29T07:26:58.107310+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 165.0,
+        "rate 8gm": 1320.0,
+        "rate 10gm": 1650.0,
+        "rate 100gm": 16500.0,
+        "rate 1000gm": 165000.0,
+        "cityName": "Bathinda",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Beawar",
+      "url": "https://www.policybazaar.com/silver-rate/beawar/",
+      "fetched_at": "2026-12-29T07:26:59.221586+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Beawar",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Belgaum",
+      "url": "https://www.policybazaar.com/silver-rate/belgaum/",
+      "fetched_at": "2026-12-29T07:26:59.574667+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Belgaum",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Bellary",
+      "url": "https://www.policybazaar.com/silver-rate/bellary/",
+      "fetched_at": "2026-12-29T07:27:00.109052+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Bellary",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Betul",
+      "url": "https://www.policybazaar.com/silver-rate/betul/",
+      "fetched_at": "2026-12-29T07:27:00.282984+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Betul",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Bhadrak",
+      "url": "https://www.policybazaar.com/silver-rate/bhadrak/",
+      "fetched_at": "2026-12-29T07:27:00.916611+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Bhadrak",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Bhagalpur",
+      "url": "https://www.policybazaar.com/silver-rate/bhagalpur/",
+      "fetched_at": "2026-12-29T07:27:01.282010+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Bhagalpur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Bharatpur",
+      "url": "https://www.policybazaar.com/silver-rate/bharatpur/",
+      "fetched_at": "2026-12-29T07:27:01.434420+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Bharatpur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Bharuch",
+      "url": "https://www.policybazaar.com/silver-rate/bharuch/",
+      "fetched_at": "2026-12-29T07:27:02.211180+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Bharuch",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Bhavnagar",
+      "url": "https://www.policybazaar.com/silver-rate/bhavnagar/",
+      "fetched_at": "2026-12-29T07:27:02.559918+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Bhavnagar",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Bhilwara",
+      "url": "https://www.policybazaar.com/silver-rate/bhilwara/",
+      "fetched_at": "2026-12-29T07:27:02.685102+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Bhilwara",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Bhimavaram",
+      "url": "https://www.policybazaar.com/silver-rate/bhimavaram/",
+      "fetched_at": "2026-12-29T07:27:02.984109+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Bhimavaram",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Bhind",
+      "url": "https://www.policybazaar.com/silver-rate/bhind/",
+      "fetched_at": "2026-12-29T07:27:04.011925+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Bhind",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Bhiwadi",
+      "url": "https://www.policybazaar.com/silver-rate/bhiwadi/",
+      "fetched_at": "2026-12-29T07:27:04.146220+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Bhiwadi",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Bhiwandi",
+      "url": "https://www.policybazaar.com/silver-rate/bhiwandi/",
+      "fetched_at": "2026-12-29T07:27:04.381174+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Bhiwandi",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Bhiwani",
+      "url": "https://www.policybazaar.com/silver-rate/bhiwani/",
+      "fetched_at": "2026-12-29T07:27:04.436779+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Bhiwani",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Bhopal",
+      "url": "https://www.policybazaar.com/silver-rate/bhopal/",
+      "fetched_at": "2026-12-29T07:27:05.237787+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 165.0,
+        "rate 8gm": 1320.0,
+        "rate 10gm": 1650.0,
+        "rate 100gm": 16500.0,
+        "rate 1000gm": 165000.0,
+        "cityName": "Bhopal",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Bhuj",
+      "url": "https://www.policybazaar.com/silver-rate/bhuj/",
+      "fetched_at": "2026-12-29T07:27:06.214182+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Bhuj",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Bhusawal",
+      "url": "https://www.policybazaar.com/silver-rate/bhusawal/",
+      "fetched_at": "2026-12-29T07:27:06.310383+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Bhusawal",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Bidar",
+      "url": "https://www.policybazaar.com/silver-rate/bidar/",
+      "fetched_at": "2026-12-29T07:27:06.810518+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Bidar",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Bikaner",
+      "url": "https://www.policybazaar.com/silver-rate/bikaner/",
+      "fetched_at": "2026-12-29T07:27:07.577517+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Bikaner",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Bilaspur",
+      "url": "https://www.policybazaar.com/silver-rate/bilaspur/",
+      "fetched_at": "2026-12-29T07:27:07.587320+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Bilaspur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Budaun",
+      "url": "https://www.policybazaar.com/silver-rate/budaun/",
+      "fetched_at": "2026-12-29T07:27:07.736799+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Budaun",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Burhanpur",
+      "url": "https://www.policybazaar.com/silver-rate/burhanpur/",
+      "fetched_at": "2026-12-29T07:27:08.277834+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Burhanpur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Chandigarh",
+      "url": "https://www.policybazaar.com/silver-rate/chandigarh/",
+      "fetched_at": "2026-12-29T07:27:08.853774+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 165.0,
+        "rate 8gm": 1320.0,
+        "rate 10gm": 1650.0,
+        "rate 100gm": 16500.0,
+        "rate 1000gm": 165000.0,
+        "cityName": "Chandigarh",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Chandrapur",
+      "url": "https://www.policybazaar.com/silver-rate/chandrapur/",
+      "fetched_at": "2026-12-29T07:27:09.467351+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Chandrapur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Chennai",
+      "url": "https://www.policybazaar.com/silver-rate/chennai/",
+      "fetched_at": "2026-12-29T07:27:10.101323+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Chennai",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Chhindwara",
+      "url": "https://www.policybazaar.com/silver-rate/chhindwara/",
+      "fetched_at": "2026-12-29T07:27:10.106690+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Chhindwara",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Chikmagalur",
+      "url": "https://www.policybazaar.com/silver-rate/chikmagalur/",
+      "fetched_at": "2026-12-29T07:27:10.127769+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Chikmagalur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Chilakaluripet",
+      "url": "https://www.policybazaar.com/silver-rate/chilakaluripet/",
+      "fetched_at": "2026-12-29T07:27:11.383954+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Chilakaluripet",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Chitradurga",
+      "url": "https://www.policybazaar.com/silver-rate/chitradurga/",
+      "fetched_at": "2026-12-29T07:27:11.882049+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Chitradurga",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Chittoor",
+      "url": "https://www.policybazaar.com/silver-rate/chittoor/",
+      "fetched_at": "2026-12-29T07:27:12.105261+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Chittoor",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Coimbatore",
+      "url": "https://www.policybazaar.com/silver-rate/coimbatore/",
+      "fetched_at": "2026-12-29T07:27:12.524052+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 165.0,
+        "rate 8gm": 1320.0,
+        "rate 10gm": 1650.0,
+        "rate 100gm": 16500.0,
+        "rate 1000gm": 165000.0,
+        "cityName": "Coimbatore",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Cuddalore",
+      "url": "https://www.policybazaar.com/silver-rate/cuddalore/",
+      "fetched_at": "2026-12-29T07:27:13.588746+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Cuddalore",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Cuttack",
+      "url": "https://www.policybazaar.com/silver-rate/cuttack/",
+      "fetched_at": "2026-12-29T07:27:13.709519+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Cuttack",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Deesa",
+      "url": "https://www.policybazaar.com/silver-rate/deesa/",
+      "fetched_at": "2026-12-29T07:27:14.153190+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Deesa",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Dehradun",
+      "url": "https://www.policybazaar.com/silver-rate/dehradun/",
+      "fetched_at": "2026-12-29T07:27:14.449657+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Dehradun",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Delhi",
+      "url": "https://www.policybazaar.com/silver-rate/delhi/",
+      "fetched_at": "2026-12-29T07:27:14.645046+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Delhi",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Deoghar",
+      "url": "https://www.policybazaar.com/silver-rate/deoghar/",
+      "fetched_at": "2026-12-29T07:27:14.771933+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Deoghar",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Dewas",
+      "url": "https://www.policybazaar.com/silver-rate/dewas/",
+      "fetched_at": "2026-12-29T07:27:15.548846+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Dewas",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Dhanbad",
+      "url": "https://www.policybazaar.com/silver-rate/dhanbad/",
+      "fetched_at": "2026-12-29T07:27:15.618255+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 165.0,
+        "rate 8gm": 1320.0,
+        "rate 10gm": 1650.0,
+        "rate 100gm": 16500.0,
+        "rate 1000gm": 165000.0,
+        "cityName": "Dhanbad",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Dharmavaram",
+      "url": "https://www.policybazaar.com/silver-rate/dharmavaram/",
+      "fetched_at": "2026-12-29T07:27:15.756548+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Dharmavaram",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Dhule",
+      "url": "https://www.policybazaar.com/silver-rate/dhule/",
+      "fetched_at": "2026-12-29T07:27:16.572147+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Dhule",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Dibrugarh",
+      "url": "https://www.policybazaar.com/silver-rate/dibrugarh/",
+      "fetched_at": "2026-12-29T07:27:17.051162+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Dibrugarh",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Dindigul",
+      "url": "https://www.policybazaar.com/silver-rate/dindigul/",
+      "fetched_at": "2026-12-29T07:27:17.082251+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Dindigul",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Durgapur",
+      "url": "https://www.policybazaar.com/silver-rate/durgapur/",
+      "fetched_at": "2026-12-29T07:27:17.117016+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Durgapur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Eluru",
+      "url": "https://www.policybazaar.com/silver-rate/eluru/",
+      "fetched_at": "2026-12-29T07:27:18.189429+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Eluru",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Erode",
+      "url": "https://www.policybazaar.com/silver-rate/erode/",
+      "fetched_at": "2026-12-29T07:27:18.200138+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 165.0,
+        "rate 8gm": 1320.0,
+        "rate 10gm": 1650.0,
+        "rate 100gm": 16500.0,
+        "rate 1000gm": 165000.0,
+        "cityName": "Erode",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Faridabad",
+      "url": "https://www.policybazaar.com/silver-rate/faridabad/",
+      "fetched_at": "2026-12-29T07:27:18.509116+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Faridabad",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Firozabad",
+      "url": "https://www.policybazaar.com/silver-rate/firozabad/",
+      "fetched_at": "2026-12-29T07:27:18.848873+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Firozabad",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Gandhidham",
+      "url": "https://www.policybazaar.com/silver-rate/gandhidham/",
+      "fetched_at": "2026-12-29T07:27:19.995301+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Gandhidham",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Gandhinagar",
+      "url": "https://www.policybazaar.com/silver-rate/gandhinagar/",
+      "fetched_at": "2026-12-29T07:27:20.163239+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Gandhinagar",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Gaya",
+      "url": "https://www.policybazaar.com/silver-rate/gaya/",
+      "fetched_at": "2026-12-29T07:27:20.176106+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Gaya",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Giridih",
+      "url": "https://www.policybazaar.com/silver-rate/giridih/",
+      "fetched_at": "2026-12-29T07:27:21.111145+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Giridih",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Godhra",
+      "url": "https://www.policybazaar.com/silver-rate/godhra/",
+      "fetched_at": "2026-12-29T07:27:22.241776+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Godhra",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Gorakhpur",
+      "url": "https://www.policybazaar.com/silver-rate/gorakhpur/",
+      "fetched_at": "2026-12-29T07:27:22.359534+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Gorakhpur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Gudivada",
+      "url": "https://www.policybazaar.com/silver-rate/gudivada/",
+      "fetched_at": "2026-12-29T07:27:22.362132+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Gudivada",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Guna",
+      "url": "https://www.policybazaar.com/silver-rate/guna/",
+      "fetched_at": "2026-12-29T07:27:23.027653+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Guna",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Guntakal",
+      "url": "https://www.policybazaar.com/silver-rate/guntakal/",
+      "fetched_at": "2026-12-29T07:27:23.794267+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Guntakal",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Guntur",
+      "url": "https://www.policybazaar.com/silver-rate/guntur/",
+      "fetched_at": "2026-12-29T07:27:24.471599+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Guntur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Gurgaon",
+      "url": "https://www.policybazaar.com/silver-rate/gurgaon/",
+      "fetched_at": "2026-12-29T07:27:24.542773+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Gurgaon",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Guwahati",
+      "url": "https://www.policybazaar.com/silver-rate/guwahati/",
+      "fetched_at": "2026-12-29T07:27:25.050677+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 165.0,
+        "rate 8gm": 1320.0,
+        "rate 10gm": 1650.0,
+        "rate 100gm": 16500.0,
+        "rate 1000gm": 165000.0,
+        "cityName": "Guwahati",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Gwalior",
+      "url": "https://www.policybazaar.com/silver-rate/gwalior/",
+      "fetched_at": "2026-12-29T07:27:25.062081+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Gwalior",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Hanumangarh",
+      "url": "https://www.policybazaar.com/silver-rate/hanumangarh/",
+      "fetched_at": "2026-12-29T07:27:26.189015+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Hanumangarh",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Hassan",
+      "url": "https://www.policybazaar.com/silver-rate/hassan/",
+      "fetched_at": "2026-12-29T07:27:26.615601+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Hassan",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Hindupur",
+      "url": "https://www.policybazaar.com/silver-rate/hindupur/",
+      "fetched_at": "2026-12-29T07:27:26.819728+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Hindupur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Hinganghat",
+      "url": "https://www.policybazaar.com/silver-rate/hinganghat/",
+      "fetched_at": "2026-12-29T07:27:26.928346+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Hinganghat",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Hisar",
+      "url": "https://www.policybazaar.com/silver-rate/hisar/",
+      "fetched_at": "2026-12-29T07:27:28.152177+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Hisar",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Hoshiarpur",
+      "url": "https://www.policybazaar.com/silver-rate/hoshiarpur/",
+      "fetched_at": "2026-12-29T07:27:28.344443+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Hoshiarpur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Hospet",
+      "url": "https://www.policybazaar.com/silver-rate/hospet/",
+      "fetched_at": "2026-12-29T07:27:29.280880+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Hospet",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Hosur",
+      "url": "https://www.policybazaar.com/silver-rate/hosur/",
+      "fetched_at": "2026-12-29T07:27:29.327817+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Hosur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Ichalkaranji",
+      "url": "https://www.policybazaar.com/silver-rate/ichalkaranji/",
+      "fetched_at": "2026-12-29T07:27:29.495149+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Ichalkaranji",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Imphal",
+      "url": "https://www.policybazaar.com/silver-rate/imphal/",
+      "fetched_at": "2026-12-29T07:27:30.428154+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Imphal",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Indore",
+      "url": "https://www.policybazaar.com/silver-rate/indore/",
+      "fetched_at": "2026-12-29T07:27:30.839424+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Indore",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Jabalpur",
+      "url": "https://www.policybazaar.com/silver-rate/jabalpur/",
+      "fetched_at": "2026-12-29T07:27:31.043394+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 165.0,
+        "rate 8gm": 1320.0,
+        "rate 10gm": 1650.0,
+        "rate 100gm": 16500.0,
+        "rate 1000gm": 165000.0,
+        "cityName": "Jabalpur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Jagdalpur",
+      "url": "https://www.policybazaar.com/silver-rate/jagdalpur/",
+      "fetched_at": "2026-12-29T07:27:31.717600+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Jagdalpur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Jaipur",
+      "url": "https://www.policybazaar.com/silver-rate/jaipur/",
+      "fetched_at": "2026-12-29T07:27:31.930585+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Jaipur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Jalandhar",
+      "url": "https://www.policybazaar.com/silver-rate/jalandhar/",
+      "fetched_at": "2026-12-29T07:27:32.053958+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Jalandhar",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Jalgaon",
+      "url": "https://www.policybazaar.com/silver-rate/jalgaon/",
+      "fetched_at": "2026-12-29T07:27:32.807952+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Jalgaon",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Jalna",
+      "url": "https://www.policybazaar.com/silver-rate/jalna/",
+      "fetched_at": "2026-12-29T07:27:33.083267+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Jalna",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Jalpaiguri",
+      "url": "https://www.policybazaar.com/silver-rate/jalpaiguri/",
+      "fetched_at": "2026-12-29T07:27:33.274843+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Jalpaiguri",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Jammu",
+      "url": "https://www.policybazaar.com/silver-rate/jammu/",
+      "fetched_at": "2026-12-29T07:27:33.537422+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Jammu",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Jamnagar",
+      "url": "https://www.policybazaar.com/silver-rate/jamnagar/",
+      "fetched_at": "2026-12-29T07:27:34.309200+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Jamnagar",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Jamshedpur",
+      "url": "https://www.policybazaar.com/silver-rate/jamshedpur/",
+      "fetched_at": "2026-12-29T07:27:35.024761+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Jamshedpur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Jhansi",
+      "url": "https://www.policybazaar.com/silver-rate/jhansi/",
+      "fetched_at": "2026-12-29T07:27:35.637221+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Jhansi",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Jind",
+      "url": "https://www.policybazaar.com/silver-rate/jind/",
+      "fetched_at": "2026-12-29T07:27:35.840986+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Jind",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Jodhpur",
+      "url": "https://www.policybazaar.com/silver-rate/jodhpur/",
+      "fetched_at": "2026-12-29T07:27:36.217846+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Jodhpur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Junagadh",
+      "url": "https://www.policybazaar.com/silver-rate/junagadh/",
+      "fetched_at": "2026-12-29T07:27:37.256787+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Junagadh",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Kadapa",
+      "url": "https://www.policybazaar.com/silver-rate/kadapa/",
+      "fetched_at": "2026-12-29T07:27:37.360258+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Kadapa",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Kaithal",
+      "url": "https://www.policybazaar.com/silver-rate/kaithal/",
+      "fetched_at": "2026-12-29T07:27:37.361182+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Kaithal",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Kakinada",
+      "url": "https://www.policybazaar.com/silver-rate/kakinada/",
+      "fetched_at": "2026-12-29T07:27:37.420505+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Kakinada",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Kanpur",
+      "url": "https://www.policybazaar.com/silver-rate/kanpur/",
+      "fetched_at": "2026-12-29T07:27:38.552968+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Kanpur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Karimnagar",
+      "url": "https://www.policybazaar.com/silver-rate/karimnagar/",
+      "fetched_at": "2026-12-29T07:27:38.555365+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Karimnagar",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Karnal",
+      "url": "https://www.policybazaar.com/silver-rate/karnal/",
+      "fetched_at": "2026-12-29T07:27:38.793631+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Karnal",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Khammam",
+      "url": "https://www.policybazaar.com/silver-rate/khammam/",
+      "fetched_at": "2026-12-29T07:27:38.905697+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Khammam",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Khandwa",
+      "url": "https://www.policybazaar.com/silver-rate/khandwa/",
+      "fetched_at": "2026-12-29T07:27:39.835892+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Khandwa",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Khanna",
+      "url": "https://www.policybazaar.com/silver-rate/khanna/",
+      "fetched_at": "2026-12-29T07:27:39.931002+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Khanna",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Kharagpur",
+      "url": "https://www.policybazaar.com/silver-rate/kharagpur/",
+      "fetched_at": "2026-12-29T07:27:40.328258+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Kharagpur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Khargone",
+      "url": "https://www.policybazaar.com/silver-rate/khargone/",
+      "fetched_at": "2026-12-29T07:27:41.155662+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Khargone",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Kochi",
+      "url": "https://www.policybazaar.com/silver-rate/kochi/",
+      "fetched_at": "2026-12-29T07:27:41.331300+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Kochi",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Kolar",
+      "url": "https://www.policybazaar.com/silver-rate/kolar/",
+      "fetched_at": "2026-12-29T07:27:42.097556+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Kolar",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Kolhapur",
+      "url": "https://www.policybazaar.com/silver-rate/kolhapur/",
+      "fetched_at": "2026-12-29T07:27:42.442041+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Kolhapur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Kolkata",
+      "url": "https://www.policybazaar.com/silver-rate/kolkata/",
+      "fetched_at": "2026-12-29T07:27:43.004333+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Kolkata",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Kollam",
+      "url": "https://www.policybazaar.com/silver-rate/kollam/",
+      "fetched_at": "2026-12-29T07:27:43.612486+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Kollam",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Korba",
+      "url": "https://www.policybazaar.com/silver-rate/korba/",
+      "fetched_at": "2026-12-29T07:27:43.662616+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Korba",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Kota",
+      "url": "https://www.policybazaar.com/silver-rate/kota/",
+      "fetched_at": "2026-12-29T07:27:43.790091+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Kota",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Kozhikode",
+      "url": "https://www.policybazaar.com/silver-rate/kozhikode/",
+      "fetched_at": "2026-12-29T07:27:44.243591+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Kozhikode",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Kumbakonam",
+      "url": "https://www.policybazaar.com/silver-rate/kumbakonam/",
+      "fetched_at": "2026-12-29T07:27:44.678953+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Kumbakonam",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Kurnool",
+      "url": "https://www.policybazaar.com/silver-rate/kurnool/",
+      "fetched_at": "2026-12-29T07:27:45.243938+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Kurnool",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Latur",
+      "url": "https://www.policybazaar.com/silver-rate/latur/",
+      "fetched_at": "2026-12-29T07:27:45.594275+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Latur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Lucknow",
+      "url": "https://www.policybazaar.com/silver-rate/lucknow/",
+      "fetched_at": "2026-12-29T07:27:46.286744+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Lucknow",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Ludhiana",
+      "url": "https://www.policybazaar.com/silver-rate/ludhiana/",
+      "fetched_at": "2026-12-29T07:27:46.759106+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Ludhiana",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Machilipatnam",
+      "url": "https://www.policybazaar.com/silver-rate/machilipatnam/",
+      "fetched_at": "2026-12-29T07:27:46.865616+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Machilipatnam",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Madanapalle",
+      "url": "https://www.policybazaar.com/silver-rate/madanapalle/",
+      "fetched_at": "2026-12-29T07:27:47.310227+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Madanapalle",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Madurai",
+      "url": "https://www.policybazaar.com/silver-rate/madurai/",
+      "fetched_at": "2026-12-29T07:27:47.870635+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Madurai",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Maheshtala",
+      "url": "https://www.policybazaar.com/silver-rate/maheshtala/",
+      "fetched_at": "2026-12-29T07:27:48.817289+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Maheshtala",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Malegaon",
+      "url": "https://www.policybazaar.com/silver-rate/malegaon/",
+      "fetched_at": "2026-12-29T07:27:49.052726+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Malegaon",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Malerkotla",
+      "url": "https://www.policybazaar.com/silver-rate/malerkotla/",
+      "fetched_at": "2026-12-29T07:27:49.236022+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Malerkotla",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Mandsaur",
+      "url": "https://www.policybazaar.com/silver-rate/mandsaur/",
+      "fetched_at": "2026-12-29T07:27:49.552820+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Mandsaur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Mandya",
+      "url": "https://www.policybazaar.com/silver-rate/mandya/",
+      "fetched_at": "2026-12-29T07:27:50.467241+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Mandya",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Mangalore",
+      "url": "https://www.policybazaar.com/silver-rate/mangalore/",
+      "fetched_at": "2026-12-29T07:27:50.711716+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Mangalore",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Mathura",
+      "url": "https://www.policybazaar.com/silver-rate/mathura/",
+      "fetched_at": "2026-12-29T07:27:51.172782+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Mathura",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Meerut",
+      "url": "https://www.policybazaar.com/silver-rate/meerut/",
+      "fetched_at": "2026-12-29T07:27:51.260329+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 165.0,
+        "rate 8gm": 1320.0,
+        "rate 10gm": 1650.0,
+        "rate 100gm": 16500.0,
+        "rate 1000gm": 165000.0,
+        "cityName": "Meerut",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Miryalaguda",
+      "url": "https://www.policybazaar.com/silver-rate/miryalaguda/",
+      "fetched_at": "2026-12-29T07:27:52.626362+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Miryalaguda",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Moga",
+      "url": "https://www.policybazaar.com/silver-rate/moga/",
+      "fetched_at": "2026-12-29T07:27:52.788963+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Moga",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Moradabad",
+      "url": "https://www.policybazaar.com/silver-rate/moradabad/",
+      "fetched_at": "2026-12-29T07:27:52.858529+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Moradabad",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Morena",
+      "url": "https://www.policybazaar.com/silver-rate/morena/",
+      "fetched_at": "2026-12-29T07:27:53.239736+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Morena",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Murwara",
+      "url": "https://www.policybazaar.com/silver-rate/murwara/",
+      "fetched_at": "2026-12-29T07:27:54.056022+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Murwara",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Muzaffarnagar",
+      "url": "https://www.policybazaar.com/silver-rate/muzaffarnagar/",
+      "fetched_at": "2026-12-29T07:27:54.819156+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Muzaffarnagar",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Muzaffarpur",
+      "url": "https://www.policybazaar.com/silver-rate/muzaffarpur/",
+      "fetched_at": "2026-12-29T07:27:55.055233+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Muzaffarpur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Mysore",
+      "url": "https://www.policybazaar.com/silver-rate/mysore/",
+      "fetched_at": "2026-12-29T07:27:55.122767+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Mysore",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Nadiad",
+      "url": "https://www.policybazaar.com/silver-rate/nadiad/",
+      "fetched_at": "2026-12-29T07:27:55.907149+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Nadiad",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Nagapattinam",
+      "url": "https://www.policybazaar.com/silver-rate/nagapattinam/",
+      "fetched_at": "2026-12-29T07:27:56.189114+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Nagapattinam",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Nagercoil",
+      "url": "https://www.policybazaar.com/silver-rate/nagercoil/",
+      "fetched_at": "2026-12-29T07:27:56.384655+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Nagercoil",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Nagpur",
+      "url": "https://www.policybazaar.com/silver-rate/nagpur/",
+      "fetched_at": "2026-12-29T07:27:57.344026+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Nagpur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Nalgonda",
+      "url": "https://www.policybazaar.com/silver-rate/nalgonda/",
+      "fetched_at": "2026-12-29T07:27:58.336996+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Nalgonda",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Nandurbar",
+      "url": "https://www.policybazaar.com/silver-rate/nandurbar/",
+      "fetched_at": "2026-12-29T07:27:58.368345+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Nandurbar",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Nandyal",
+      "url": "https://www.policybazaar.com/silver-rate/nandyal/",
+      "fetched_at": "2026-12-29T07:27:58.792197+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Nandyal",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Nashik",
+      "url": "https://www.policybazaar.com/silver-rate/nashik/",
+      "fetched_at": "2026-12-29T07:27:59.414935+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Nashik",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Navsari",
+      "url": "https://www.policybazaar.com/silver-rate/navsari/",
+      "fetched_at": "2026-12-29T07:27:59.849102+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Navsari",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Neemuch",
+      "url": "https://www.policybazaar.com/silver-rate/neemuch/",
+      "fetched_at": "2026-12-29T07:28:00.496032+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Neemuch",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Nellore",
+      "url": "https://www.policybazaar.com/silver-rate/nellore/",
+      "fetched_at": "2026-12-29T07:28:00.522868+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Nellore",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Neyveli",
+      "url": "https://www.policybazaar.com/silver-rate/neyveli/",
+      "fetched_at": "2026-12-29T07:28:00.569614+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Neyveli",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Nizamabad",
+      "url": "https://www.policybazaar.com/silver-rate/nizamabad/",
+      "fetched_at": "2026-12-29T07:28:01.130991+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Nizamabad",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Noida",
+      "url": "https://www.policybazaar.com/silver-rate/noida/",
+      "fetched_at": "2026-12-29T07:28:02.049729+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Noida",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Ongole",
+      "url": "https://www.policybazaar.com/silver-rate/ongole/",
+      "fetched_at": "2026-12-29T07:28:02.097097+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Ongole",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Osmanabad",
+      "url": "https://www.policybazaar.com/silver-rate/osmanabad/",
+      "fetched_at": "2026-12-29T07:28:02.714956+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Osmanabad",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Palanpur",
+      "url": "https://www.policybazaar.com/silver-rate/palanpur/",
+      "fetched_at": "2026-12-29T07:28:02.913360+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Palanpur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Palwal",
+      "url": "https://www.policybazaar.com/silver-rate/palwal/",
+      "fetched_at": "2026-12-29T07:28:04.086236+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Palwal",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Panchkula",
+      "url": "https://www.policybazaar.com/silver-rate/panchkula/",
+      "fetched_at": "2026-12-29T07:28:04.626365+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Panchkula",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Panipat",
+      "url": "https://www.policybazaar.com/silver-rate/panipat/",
+      "fetched_at": "2026-12-29T07:28:04.866860+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Panipat",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Panvel",
+      "url": "https://www.policybazaar.com/silver-rate/panvel/",
+      "fetched_at": "2026-12-29T07:28:04.878335+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Panvel",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Parbhani",
+      "url": "https://www.policybazaar.com/silver-rate/parbhani/",
+      "fetched_at": "2026-12-29T07:28:05.641176+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Parbhani",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Patan",
+      "url": "https://www.policybazaar.com/silver-rate/patan/",
+      "fetched_at": "2026-12-29T07:28:05.995878+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Patan",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Pathankot",
+      "url": "https://www.policybazaar.com/silver-rate/pathankot/",
+      "fetched_at": "2026-12-29T07:28:06.506277+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Pathankot",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Patiala",
+      "url": "https://www.policybazaar.com/silver-rate/patiala/",
+      "fetched_at": "2026-12-29T07:28:06.654330+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Patiala",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Patna",
+      "url": "https://www.policybazaar.com/silver-rate/patna/",
+      "fetched_at": "2026-12-29T07:28:07.182242+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Patna",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Porbandar",
+      "url": "https://www.policybazaar.com/silver-rate/porbandar/",
+      "fetched_at": "2026-12-29T07:28:08.202129+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Porbandar",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Proddatur",
+      "url": "https://www.policybazaar.com/silver-rate/proddatur/",
+      "fetched_at": "2026-12-29T07:28:08.261448+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Proddatur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Pudukkottai",
+      "url": "https://www.policybazaar.com/silver-rate/pudukkottai/",
+      "fetched_at": "2026-12-29T07:28:08.667721+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Pudukkottai",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Pune",
+      "url": "https://www.policybazaar.com/silver-rate/pune/",
+      "fetched_at": "2026-12-29T07:28:09.211089+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Pune",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Puri",
+      "url": "https://www.policybazaar.com/silver-rate/puri/",
+      "fetched_at": "2026-12-29T07:28:10.441728+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Puri",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Purnia",
+      "url": "https://www.policybazaar.com/silver-rate/purnia/",
+      "fetched_at": "2026-12-29T07:28:10.598301+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Purnia",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Raichur",
+      "url": "https://www.policybazaar.com/silver-rate/raichur/",
+      "fetched_at": "2026-12-29T07:28:10.669749+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Raichur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Raiganj",
+      "url": "https://www.policybazaar.com/silver-rate/raiganj/",
+      "fetched_at": "2026-12-29T07:28:10.859873+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Raiganj",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Raigarh",
+      "url": "https://www.policybazaar.com/silver-rate/raigarh/",
+      "fetched_at": "2026-12-29T07:28:11.866289+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Raigarh",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Raipur",
+      "url": "https://www.policybazaar.com/silver-rate/raipur/",
+      "fetched_at": "2026-12-29T07:28:12.243470+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Raipur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Rajahmundry",
+      "url": "https://www.policybazaar.com/silver-rate/rajahmundry/",
+      "fetched_at": "2026-12-29T07:28:12.362696+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Rajahmundry",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Rajapalayam",
+      "url": "https://www.policybazaar.com/silver-rate/rajapalayam/",
+      "fetched_at": "2026-12-29T07:28:12.564226+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Rajapalayam",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Rajkot",
+      "url": "https://www.policybazaar.com/silver-rate/rajkot/",
+      "fetched_at": "2026-12-29T07:28:14.052581+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Rajkot",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Rajnandgaon",
+      "url": "https://www.policybazaar.com/silver-rate/rajnandgaon/",
+      "fetched_at": "2026-12-29T07:28:14.103010+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Rajnandgaon",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Ramagundam",
+      "url": "https://www.policybazaar.com/silver-rate/ramagundam/",
+      "fetched_at": "2026-12-29T07:28:14.299955+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Ramagundam",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Rampur",
+      "url": "https://www.policybazaar.com/silver-rate/rampur/",
+      "fetched_at": "2026-12-29T07:28:14.682949+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Rampur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Ranchi",
+      "url": "https://www.policybazaar.com/silver-rate/ranchi/",
+      "fetched_at": "2026-12-29T07:28:15.328859+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Ranchi",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Ratlam",
+      "url": "https://www.policybazaar.com/silver-rate/ratlam/",
+      "fetched_at": "2026-12-29T07:28:15.381029+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Ratlam",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Rewa",
+      "url": "https://www.policybazaar.com/silver-rate/rewa/",
+      "fetched_at": "2026-12-29T07:28:15.804366+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Rewa",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Rewari",
+      "url": "https://www.policybazaar.com/silver-rate/rewari/",
+      "fetched_at": "2026-12-29T07:28:16.133270+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Rewari",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Rohtak",
+      "url": "https://www.policybazaar.com/silver-rate/rohtak/",
+      "fetched_at": "2026-12-29T07:28:17.351918+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Rohtak",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Roorkee",
+      "url": "https://www.policybazaar.com/silver-rate/roorkee/",
+      "fetched_at": "2026-12-29T07:28:17.414823+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Roorkee",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Sagar",
+      "url": "https://www.policybazaar.com/silver-rate/sagar/",
+      "fetched_at": "2026-12-29T07:28:17.728996+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Sagar",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Saharanpur",
+      "url": "https://www.policybazaar.com/silver-rate/saharanpur/",
+      "fetched_at": "2026-12-29T07:28:18.052764+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Saharanpur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Salem",
+      "url": "https://www.policybazaar.com/silver-rate/salem/",
+      "fetched_at": "2026-12-29T07:28:19.230194+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Salem",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Sambalpur",
+      "url": "https://www.policybazaar.com/silver-rate/sambalpur/",
+      "fetched_at": "2026-12-29T07:28:19.267517+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Sambalpur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Satara",
+      "url": "https://www.policybazaar.com/silver-rate/satara/",
+      "fetched_at": "2026-12-29T07:28:19.364865+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Satara",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Satna",
+      "url": "https://www.policybazaar.com/silver-rate/satna/",
+      "fetched_at": "2026-12-29T07:28:19.781962+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Satna",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Seoni",
+      "url": "https://www.policybazaar.com/silver-rate/seoni/",
+      "fetched_at": "2026-12-29T07:28:20.818348+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Seoni",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Shillong",
+      "url": "https://www.policybazaar.com/silver-rate/shillong/",
+      "fetched_at": "2026-12-29T07:28:20.836685+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Shillong",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Shimla",
+      "url": "https://www.policybazaar.com/silver-rate/shimla/",
+      "fetched_at": "2026-12-29T07:28:20.982437+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Shimla",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Shimoga",
+      "url": "https://www.policybazaar.com/silver-rate/shimoga/",
+      "fetched_at": "2026-12-29T07:28:21.257620+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Shimoga",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Sikar",
+      "url": "https://www.policybazaar.com/silver-rate/sikar/",
+      "fetched_at": "2026-12-29T07:28:22.100797+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Sikar",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Silchar",
+      "url": "https://www.policybazaar.com/silver-rate/silchar/",
+      "fetched_at": "2026-12-29T07:28:22.763207+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Silchar",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Siliguri",
+      "url": "https://www.policybazaar.com/silver-rate/siliguri/",
+      "fetched_at": "2026-12-29T07:28:23.038352+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Siliguri",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Singrauli",
+      "url": "https://www.policybazaar.com/silver-rate/singrauli/",
+      "fetched_at": "2026-12-29T07:28:23.086263+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Singrauli",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Sirsa",
+      "url": "https://www.policybazaar.com/silver-rate/sirsa/",
+      "fetched_at": "2026-12-29T07:28:24.099223+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Sirsa",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Solapur",
+      "url": "https://www.policybazaar.com/silver-rate/solapur/",
+      "fetched_at": "2026-12-29T07:28:24.380159+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Solapur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Srikakulam",
+      "url": "https://www.policybazaar.com/silver-rate/srikakulam/",
+      "fetched_at": "2026-12-29T07:28:24.540634+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Srikakulam",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Srinagar",
+      "url": "https://www.policybazaar.com/silver-rate/srinagar/",
+      "fetched_at": "2026-12-29T07:28:24.872913+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Srinagar",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Surat",
+      "url": "https://www.policybazaar.com/silver-rate/surat/",
+      "fetched_at": "2026-12-29T07:28:25.384300+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Surat",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Suryapet",
+      "url": "https://www.policybazaar.com/silver-rate/suryapet/",
+      "fetched_at": "2026-12-29T07:28:26.256156+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Suryapet",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Tadepalligudem",
+      "url": "https://www.policybazaar.com/silver-rate/tadepalligudem/",
+      "fetched_at": "2026-12-29T07:28:26.390776+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Tadepalligudem",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Tenali",
+      "url": "https://www.policybazaar.com/silver-rate/tenali/",
+      "fetched_at": "2026-12-29T07:28:27.303747+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Tenali",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Thane",
+      "url": "https://www.policybazaar.com/silver-rate/thane/",
+      "fetched_at": "2026-12-29T07:28:27.747436+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Thane",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Thanjavur",
+      "url": "https://www.policybazaar.com/silver-rate/thanjavur/",
+      "fetched_at": "2026-12-29T07:28:28.284409+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Thanjavur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Thrissur",
+      "url": "https://www.policybazaar.com/silver-rate/thrissur/",
+      "fetched_at": "2026-12-29T07:28:28.633526+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Thrissur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Tirunelveli",
+      "url": "https://www.policybazaar.com/silver-rate/tirunelveli/",
+      "fetched_at": "2026-12-29T07:28:29.154664+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Tirunelveli",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Tirupati",
+      "url": "https://www.policybazaar.com/silver-rate/tirupati/",
+      "fetched_at": "2026-12-29T07:28:29.819682+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Tirupati",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Tiruppur",
+      "url": "https://www.policybazaar.com/silver-rate/tiruppur/",
+      "fetched_at": "2026-12-29T07:28:30.588151+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Tiruppur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Tiruvannamalai",
+      "url": "https://www.policybazaar.com/silver-rate/tiruvannamalai/",
+      "fetched_at": "2026-12-29T07:28:30.940033+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Tiruvannamalai",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Udaipur",
+      "url": "https://www.policybazaar.com/silver-rate/udaipur/",
+      "fetched_at": "2026-12-29T07:28:31.577309+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Udaipur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Udgir",
+      "url": "https://www.policybazaar.com/silver-rate/udgir/",
+      "fetched_at": "2026-12-29T07:28:31.728137+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Udgir",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Udupi",
+      "url": "https://www.policybazaar.com/silver-rate/udupi/",
+      "fetched_at": "2026-12-29T07:28:32.085659+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Udupi",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Ujjain",
+      "url": "https://www.policybazaar.com/silver-rate/ujjain/",
+      "fetched_at": "2026-12-29T07:28:32.683212+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Ujjain",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Ulhasnagar",
+      "url": "https://www.policybazaar.com/silver-rate/ulhasnagar/",
+      "fetched_at": "2026-12-29T07:28:32.826824+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Ulhasnagar",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Vadodara",
+      "url": "https://www.policybazaar.com/silver-rate/vadodara/",
+      "fetched_at": "2026-12-29T07:28:33.882903+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Vadodara",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Valsad",
+      "url": "https://www.policybazaar.com/silver-rate/valsad/",
+      "fetched_at": "2026-12-29T07:28:34.510843+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Valsad",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Varanasi",
+      "url": "https://www.policybazaar.com/silver-rate/varanasi/",
+      "fetched_at": "2026-12-29T07:28:34.832131+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Varanasi",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Vellore",
+      "url": "https://www.policybazaar.com/silver-rate/vellore/",
+      "fetched_at": "2026-12-29T07:28:34.835187+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Vellore",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Vidisha",
+      "url": "https://www.policybazaar.com/silver-rate/vidisha/",
+      "fetched_at": "2026-12-29T07:28:35.171682+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Vidisha",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Vijayawada",
+      "url": "https://www.policybazaar.com/silver-rate/vijayawada/",
+      "fetched_at": "2026-12-29T07:28:35.755604+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Vijayawada",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Visakhapatnam",
+      "url": "https://www.policybazaar.com/silver-rate/visakhapatnam/",
+      "fetched_at": "2026-12-29T07:28:37.139568+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Visakhapatnam",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Vizianagaram",
+      "url": "https://www.policybazaar.com/silver-rate/vizianagaram/",
+      "fetched_at": "2026-12-29T07:28:37.253251+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Vizianagaram",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Warangal",
+      "url": "https://www.policybazaar.com/silver-rate/warangal/",
+      "fetched_at": "2026-12-29T07:28:37.470461+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Warangal",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Wardha",
+      "url": "https://www.policybazaar.com/silver-rate/wardha/",
+      "fetched_at": "2026-12-29T07:28:38.136179+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Wardha",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Yavatmal",
+      "url": "https://www.policybazaar.com/silver-rate/yavatmal/",
+      "fetched_at": "2026-12-29T07:28:38.241279+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Yavatmal",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Haryana",
+      "url": "https://www.policybazaar.com/silver-rate/haryana/",
+      "fetched_at": "2026-12-29T07:28:38.657296+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Haryana",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Andhra Pradesh",
+      "url": "https://www.policybazaar.com/silver-rate/andhra-pradesh/",
+      "fetched_at": "2026-12-29T07:28:38.789293+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Andhra Pradesh",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Odisha",
+      "url": "https://www.policybazaar.com/silver-rate/odisha/",
+      "fetched_at": "2026-12-29T07:28:39.964882+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Odisha",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Maharashtra",
+      "url": "https://www.policybazaar.com/silver-rate/maharashtra/",
+      "fetched_at": "2026-12-29T07:28:40.492966+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Maharashtra",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Rajasthan",
+      "url": "https://www.policybazaar.com/silver-rate/rajasthan/",
+      "fetched_at": "2026-12-29T07:28:40.939942+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Rajasthan",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Bihar",
+      "url": "https://www.policybazaar.com/silver-rate/bihar/",
+      "fetched_at": "2026-12-29T07:28:40.978137+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Bihar",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Himachal Pradesh",
+      "url": "https://www.policybazaar.com/silver-rate/himachal-pradesh/",
+      "fetched_at": "2026-12-29T07:28:41.066278+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Himachal Pradesh",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Telangana",
+      "url": "https://www.policybazaar.com/silver-rate/telangana/",
+      "fetched_at": "2026-12-29T07:28:41.903348+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Telangana",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "West Bengal",
+      "url": "https://www.policybazaar.com/silver-rate/west-bengal/",
+      "fetched_at": "2026-12-29T07:28:43.048642+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "West Bengal",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Jharkhand",
+      "url": "https://www.policybazaar.com/silver-rate/jharkhand/",
+      "fetched_at": "2026-12-29T07:28:43.100316+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Jharkhand",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Assam",
+      "url": "https://www.policybazaar.com/silver-rate/assam/",
+      "fetched_at": "2026-12-29T07:28:43.172200+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Assam",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Uttar Pradesh",
+      "url": "https://www.policybazaar.com/silver-rate/uttar-pradesh/",
+      "fetched_at": "2026-12-29T07:28:43.284311+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Uttar Pradesh",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Uttarakhand",
+      "url": "https://www.policybazaar.com/silver-rate/uttarakhand/",
+      "fetched_at": "2026-12-29T07:28:44.048547+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Uttarakhand",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Tamil Nadu",
+      "url": "https://www.policybazaar.com/silver-rate/tamil-nadu/",
+      "fetched_at": "2026-12-29T07:28:44.539932+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Tamil Nadu",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Chhattisgarh",
+      "url": "https://www.policybazaar.com/silver-rate/chhattisgarh/",
+      "fetched_at": "2026-12-29T07:28:45.029889+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Chhattisgarh",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Tripura",
+      "url": "https://www.policybazaar.com/silver-rate/tripura/",
+      "fetched_at": "2026-12-29T07:28:45.133443+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Tripura",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Madhya Pradesh",
+      "url": "https://www.policybazaar.com/silver-rate/madhya-pradesh/",
+      "fetched_at": "2026-12-29T07:28:45.576989+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 165.0,
+        "rate 8gm": 1320.0,
+        "rate 10gm": 1650.0,
+        "rate 100gm": 16500.0,
+        "rate 1000gm": 165000.0,
+        "cityName": "Madhya Pradesh",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Sikkim",
+      "url": "https://www.policybazaar.com/silver-rate/sikkim/",
+      "fetched_at": "2026-12-29T07:28:45.661907+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Sikkim",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Manipur",
+      "url": "https://www.policybazaar.com/silver-rate/manipur/",
+      "fetched_at": "2026-12-29T07:28:46.112033+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Manipur",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Arunachal Pradesh",
+      "url": "https://www.policybazaar.com/silver-rate/arunachal-pradesh/",
+      "fetched_at": "2026-12-29T07:28:46.268559+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": null,
+        "rate 8gm": null,
+        "rate 10gm": null,
+        "rate 100gm": null,
+        "rate 1000gm": null,
+        "cityName": "Arunachal Pradesh",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Nagaland",
+      "url": "https://www.policybazaar.com/silver-rate/nagaland/",
+      "fetched_at": "2026-12-29T07:28:47.348685+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Nagaland",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Meghalaya",
+      "url": "https://www.policybazaar.com/silver-rate/meghalaya/",
+      "fetched_at": "2026-12-29T07:28:47.468888+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Meghalaya",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    },
+    {
+      "metal": "Silver",
+      "city": "Mizoram",
+      "url": "https://www.policybazaar.com/silver-rate/mizoram/",
+      "fetched_at": "2026-12-29T07:28:47.599141+05:30",
+      "error": null,
+      "data": {
+        "rate 1gm": 160.0,
+        "rate 8gm": 1280.0,
+        "rate 10gm": 1600.0,
+        "rate 100gm": 16000.0,
+        "rate 1000gm": 160000.0,
+        "cityName": "Mizoram",
+        "dayMonYear": "29 December 2026",
+        "monYear": "December 2026",
+        "currentYear": 2026
+      },
+      "stale": false
+    }
+  ]
+}

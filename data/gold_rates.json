@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-29T15:04:18.150382+05:30",
+  "generated_at": "2026-12-29T23:30:03.344988+05:30",
   "rates": [
     {
       "metal": "Gold",
       "city": "Ahmedabad",
       "url": "https://www.policybazaar.com/gold-rate/ahmedabad/",
-      "fetched_at": "2026-12-29T15:04:18.151129+05:30",
+      "fetched_at": "2026-12-29T23:30:03.345599+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12231.0,
@@ -31,7 +31,7 @@
       "metal": "Gold",
       "city": "Ahmednagar",
       "url": "https://www.policybazaar.com/gold-rate/ahmednagar/",
-      "fetched_at": "2026-12-29T15:04:18.151680+05:30",
+      "fetched_at": "2026-12-29T23:30:03.346096+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -57,7 +57,7 @@
       "metal": "Gold",
       "city": "Ayodhya",
       "url": "https://www.policybazaar.com/gold-rate/ayodhya/",
-      "fetched_at": "2026-12-29T15:04:18.151866+05:30",
+      "fetched_at": "2026-12-29T23:30:03.346357+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -83,7 +83,7 @@
       "metal": "Gold",
       "city": "Balangir",
       "url": "https://www.policybazaar.com/gold-rate/balangir/",
-      "fetched_at": "2026-12-29T15:04:18.152109+05:30",
+      "fetched_at": "2026-12-29T23:30:03.346612+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -109,7 +109,7 @@
       "metal": "Gold",
       "city": "Balasore",
       "url": "https://www.policybazaar.com/gold-rate/balasore/",
-      "fetched_at": "2026-12-29T15:04:19.338872+05:30",
+      "fetched_at": "2026-12-29T23:30:04.585296+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12406.0,
@@ -135,7 +135,7 @@
       "metal": "Gold",
       "city": "Baripada",
       "url": "https://www.policybazaar.com/gold-rate/baripada/",
-      "fetched_at": "2026-12-29T15:04:19.343428+05:30",
+      "fetched_at": "2026-12-29T23:30:04.777425+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12406.0,
@@ -161,7 +161,7 @@
       "metal": "Gold",
       "city": "Berhampur",
       "url": "https://www.policybazaar.com/gold-rate/berhampur/",
-      "fetched_at": "2026-12-29T15:04:20.146085+05:30",
+      "fetched_at": "2026-12-29T23:30:04.841043+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -187,7 +187,7 @@
       "metal": "Gold",
       "city": "Chhatarpur",
       "url": "https://www.policybazaar.com/gold-rate/chhatarpur/",
-      "fetched_at": "2026-12-29T15:04:20.224295+05:30",
+      "fetched_at": "2026-12-29T23:30:04.890251+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -213,7 +213,7 @@
       "metal": "Gold",
       "city": "Chirala",
       "url": "https://www.policybazaar.com/gold-rate/chirala/",
-      "fetched_at": "2026-12-29T15:04:20.476086+05:30",
+      "fetched_at": "2026-12-29T23:30:06.865344+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -239,7 +239,7 @@
       "metal": "Gold",
       "city": "Darjeeling",
       "url": "https://www.policybazaar.com/gold-rate/darjeeling/",
-      "fetched_at": "2026-12-29T15:04:20.877897+05:30",
+      "fetched_at": "2026-12-29T23:30:06.957402+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -265,7 +265,7 @@
       "metal": "Gold",
       "city": "Dharamshala",
       "url": "https://www.policybazaar.com/gold-rate/dharamshala/",
-      "fetched_at": "2026-12-29T15:04:21.889939+05:30",
+      "fetched_at": "2026-12-29T23:30:07.186089+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -291,7 +291,7 @@
       "metal": "Gold",
       "city": "Dispur",
       "url": "https://www.policybazaar.com/gold-rate/dispur/",
-      "fetched_at": "2026-12-29T15:04:22.464875+05:30",
+      "fetched_at": "2026-12-29T23:30:07.542612+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -317,7 +317,7 @@
       "metal": "Gold",
       "city": "Faridkot",
       "url": "https://www.policybazaar.com/gold-rate/faridkot/",
-      "fetched_at": "2026-12-29T15:04:22.668464+05:30",
+      "fetched_at": "2026-12-29T23:30:08.017593+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -343,7 +343,7 @@
       "metal": "Gold",
       "city": "Farrukhabad",
       "url": "https://www.policybazaar.com/gold-rate/farrukhabad/",
-      "fetched_at": "2026-12-29T15:04:22.993692+05:30",
+      "fetched_at": "2026-12-29T23:30:08.554632+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -369,7 +369,7 @@
       "metal": "Gold",
       "city": "Gangavathi",
       "url": "https://www.policybazaar.com/gold-rate/gangavathi/",
-      "fetched_at": "2026-12-29T15:04:23.969827+05:30",
+      "fetched_at": "2026-12-29T23:30:08.707144+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12238.0,
@@ -395,7 +395,7 @@
       "metal": "Gold",
       "city": "Gangtok",
       "url": "https://www.policybazaar.com/gold-rate/gangtok/",
-      "fetched_at": "2026-12-29T15:04:24.125628+05:30",
+      "fetched_at": "2026-12-29T23:30:08.724271+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -421,7 +421,7 @@
       "metal": "Gold",
       "city": "Ghaziabad",
       "url": "https://www.policybazaar.com/gold-rate/ghaziabad/",
-      "fetched_at": "2026-12-29T15:04:24.183485+05:30",
+      "fetched_at": "2026-12-29T23:30:09.634867+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -447,7 +447,7 @@
       "metal": "Gold",
       "city": "Gondia",
       "url": "https://www.policybazaar.com/gold-rate/gondia/",
-      "fetched_at": "2026-12-29T15:04:24.518230+05:30",
+      "fetched_at": "2026-12-29T23:30:10.032605+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -473,7 +473,7 @@
       "metal": "Gold",
       "city": "Gudiyatham",
       "url": "https://www.policybazaar.com/gold-rate/gudiyatham/",
-      "fetched_at": "2026-12-29T15:04:25.401397+05:30",
+      "fetched_at": "2026-12-29T23:30:10.451609+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -499,7 +499,7 @@
       "metal": "Gold",
       "city": "Hazaribagh",
       "url": "https://www.policybazaar.com/gold-rate/hazaribagh/",
-      "fetched_at": "2026-12-29T15:04:25.524421+05:30",
+      "fetched_at": "2026-12-29T23:30:11.180871+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -525,7 +525,7 @@
       "metal": "Gold",
       "city": "Howrah",
       "url": "https://www.policybazaar.com/gold-rate/howrah/",
-      "fetched_at": "2026-12-29T15:04:25.767346+05:30",
+      "fetched_at": "2026-12-29T23:30:11.273242+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -551,7 +551,7 @@
       "metal": "Gold",
       "city": "Itarsi",
       "url": "https://www.policybazaar.com/gold-rate/itarsi/",
-      "fetched_at": "2026-12-29T15:04:26.584486+05:30",
+      "fetched_at": "2026-12-29T23:30:11.508109+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -577,7 +577,7 @@
       "metal": "Gold",
       "city": "Jagtial",
       "url": "https://www.policybazaar.com/gold-rate/jagtial/",
-      "fetched_at": "2026-12-29T15:04:27.604425+05:30",
+      "fetched_at": "2026-12-29T23:30:12.441749+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -603,7 +603,7 @@
       "metal": "Gold",
       "city": "Jorhat",
       "url": "https://www.policybazaar.com/gold-rate/jorhat/",
-      "fetched_at": "2026-12-29T15:04:27.757157+05:30",
+      "fetched_at": "2026-12-29T23:30:12.658087+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -629,7 +629,7 @@
       "metal": "Gold",
       "city": "Kadiri",
       "url": "https://www.policybazaar.com/gold-rate/kadiri/",
-      "fetched_at": "2026-12-29T15:04:28.007426+05:30",
+      "fetched_at": "2026-12-29T23:30:12.817623+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -655,7 +655,7 @@
       "metal": "Gold",
       "city": "Kalyan",
       "url": "https://www.policybazaar.com/gold-rate/kalyan/",
-      "fetched_at": "2026-12-29T15:04:28.575007+05:30",
+      "fetched_at": "2026-12-29T23:30:12.902422+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -681,7 +681,7 @@
       "metal": "Gold",
       "city": "Kanchipuram",
       "url": "https://www.policybazaar.com/gold-rate/kanchipuram/",
-      "fetched_at": "2026-12-29T15:04:29.249388+05:30",
+      "fetched_at": "2026-12-29T23:30:13.893950+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -707,7 +707,7 @@
       "metal": "Gold",
       "city": "Kannur",
       "url": "https://www.policybazaar.com/gold-rate/kannur/",
-      "fetched_at": "2026-12-29T15:04:29.713460+05:30",
+      "fetched_at": "2026-12-29T23:30:14.238358+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -733,7 +733,7 @@
       "metal": "Gold",
       "city": "Kapurthala",
       "url": "https://www.policybazaar.com/gold-rate/kapurthala/",
-      "fetched_at": "2026-12-29T15:04:29.944552+05:30",
+      "fetched_at": "2026-12-29T23:30:14.472205+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -759,7 +759,7 @@
       "metal": "Gold",
       "city": "Karaikudi",
       "url": "https://www.policybazaar.com/gold-rate/karaikudi/",
-      "fetched_at": "2026-12-29T15:04:30.911166+05:30",
+      "fetched_at": "2026-12-29T23:30:15.276267+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12248.0,
@@ -785,7 +785,7 @@
       "metal": "Gold",
       "city": "Karur",
       "url": "https://www.policybazaar.com/gold-rate/karur/",
-      "fetched_at": "2026-12-29T15:04:31.026455+05:30",
+      "fetched_at": "2026-12-29T23:30:15.771034+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -811,7 +811,7 @@
       "metal": "Gold",
       "city": "Kavali",
       "url": "https://www.policybazaar.com/gold-rate/kavali/",
-      "fetched_at": "2026-12-29T15:04:31.489390+05:30",
+      "fetched_at": "2026-12-29T23:30:15.962996+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -837,7 +837,7 @@
       "metal": "Gold",
       "city": "Kavaratti",
       "url": "https://www.policybazaar.com/gold-rate/kavaratti/",
-      "fetched_at": "2026-12-29T15:04:32.226238+05:30",
+      "fetched_at": "2026-12-29T23:30:16.546146+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -863,7 +863,7 @@
       "metal": "Gold",
       "city": "Kohima",
       "url": "https://www.policybazaar.com/gold-rate/kohima/",
-      "fetched_at": "2026-12-29T15:04:32.967834+05:30",
+      "fetched_at": "2026-12-29T23:30:17.388494+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -889,7 +889,7 @@
       "metal": "Gold",
       "city": "Malappuram",
       "url": "https://www.policybazaar.com/gold-rate/malappuram/",
-      "fetched_at": "2026-12-29T15:04:33.082462+05:30",
+      "fetched_at": "2026-12-29T23:30:17.588441+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -915,7 +915,7 @@
       "metal": "Gold",
       "city": "Mangalagiri",
       "url": "https://www.policybazaar.com/gold-rate/mangalagiri/",
-      "fetched_at": "2026-12-29T15:04:33.459605+05:30",
+      "fetched_at": "2026-12-29T23:30:18.260103+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -941,7 +941,7 @@
       "metal": "Gold",
       "city": "Mirzapur",
       "url": "https://www.policybazaar.com/gold-rate/mirzapur/",
-      "fetched_at": "2026-12-29T15:04:34.068405+05:30",
+      "fetched_at": "2026-12-29T23:30:18.407843+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -967,7 +967,7 @@
       "metal": "Gold",
       "city": "Morbi",
       "url": "https://www.policybazaar.com/gold-rate/morbi/",
-      "fetched_at": "2026-12-29T15:04:34.256783+05:30",
+      "fetched_at": "2026-12-29T23:30:19.336736+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12231.0,
@@ -993,7 +993,7 @@
       "metal": "Gold",
       "city": "Nanded",
       "url": "https://www.policybazaar.com/gold-rate/nanded/",
-      "fetched_at": "2026-12-29T15:04:34.578925+05:30",
+      "fetched_at": "2026-12-29T23:30:19.792223+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -1019,7 +1019,7 @@
       "metal": "Gold",
       "city": "Phagwara",
       "url": "https://www.policybazaar.com/gold-rate/phagwara/",
-      "fetched_at": "2026-12-29T15:04:35.170842+05:30",
+      "fetched_at": "2026-12-29T23:30:19.966547+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -1045,7 +1045,7 @@
       "metal": "Gold",
       "city": "Pimpri Chinchwad",
       "url": "https://www.policybazaar.com/gold-rate/pimpri-chinchwad/",
-      "fetched_at": "2026-12-29T15:04:35.326072+05:30",
+      "fetched_at": "2026-12-29T23:30:20.214005+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -1071,7 +1071,7 @@
       "metal": "Gold",
       "city": "Ramanathapuram",
       "url": "https://www.policybazaar.com/gold-rate/ramanathapuram/",
-      "fetched_at": "2026-12-29T15:04:36.107388+05:30",
+      "fetched_at": "2026-12-29T23:30:21.394267+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -1097,7 +1097,7 @@
       "metal": "Gold",
       "city": "Sangli",
       "url": "https://www.policybazaar.com/gold-rate/sangli/",
-      "fetched_at": "2026-12-29T15:04:36.426129+05:30",
+      "fetched_at": "2026-12-29T23:30:21.770423+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -1123,7 +1123,7 @@
       "metal": "Gold",
       "city": "Siddipet",
       "url": "https://www.policybazaar.com/gold-rate/siddipet/",
-      "fetched_at": "2026-12-29T15:04:36.593877+05:30",
+      "fetched_at": "2026-12-29T23:30:21.808819+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -1149,7 +1149,7 @@
       "metal": "Gold",
       "city": "Sivakasi",
       "url": "https://www.policybazaar.com/gold-rate/sivakasi/",
-      "fetched_at": "2026-12-29T15:04:37.235171+05:30",
+      "fetched_at": "2026-12-29T23:30:21.978448+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -1175,7 +1175,7 @@
       "metal": "Gold",
       "city": "Trivandrum",
       "url": "https://www.policybazaar.com/gold-rate/trivandrum/",
-      "fetched_at": "2026-12-29T15:04:38.017395+05:30",
+      "fetched_at": "2026-12-29T23:30:22.404634+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -1201,7 +1201,7 @@
       "metal": "Gold",
       "city": "Vapi",
       "url": "https://www.policybazaar.com/gold-rate/vapi/",
-      "fetched_at": "2026-12-29T15:04:38.167826+05:30",
+      "fetched_at": "2026-12-29T23:30:22.863006+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12231.0,
@@ -1227,7 +1227,7 @@
       "metal": "Gold",
       "city": "Vasai",
       "url": "https://www.policybazaar.com/gold-rate/vasai/",
-      "fetched_at": "2026-12-29T15:04:38.673432+05:30",
+      "fetched_at": "2026-12-29T23:30:23.038270+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -1253,7 +1253,7 @@
       "metal": "Gold",
       "city": "Vijayapura",
       "url": "https://www.policybazaar.com/gold-rate/vijayapura/",
-      "fetched_at": "2026-12-29T15:04:39.252111+05:30",
+      "fetched_at": "2026-12-29T23:30:23.256967+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12238.0,
@@ -1279,7 +1279,7 @@
       "metal": "Gold",
       "city": "Punjab",
       "url": "https://www.policybazaar.com/gold-rate/punjab/",
-      "fetched_at": "2026-12-29T15:04:39.721327+05:30",
+      "fetched_at": "2026-12-29T23:30:24.466009+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -1305,7 +1305,7 @@
       "metal": "Gold",
       "city": "Hyderabad",
       "url": "https://www.policybazaar.com/gold-rate/hyderabad/",
-      "fetched_at": "2026-12-29T15:04:40.368305+05:30",
+      "fetched_at": "2026-12-29T23:30:25.097397+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -1331,7 +1331,7 @@
       "metal": "Gold",
       "city": "Bangalore",
       "url": "https://www.policybazaar.com/gold-rate/bangalore/",
-      "fetched_at": "2026-12-29T15:04:40.428035+05:30",
+      "fetched_at": "2026-12-29T23:30:25.115691+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12238.0,
@@ -1357,7 +1357,7 @@
       "metal": "Gold",
       "city": "Mumbai",
       "url": "https://www.policybazaar.com/gold-rate/mumbai/",
-      "fetched_at": "2026-12-29T15:04:40.433851+05:30",
+      "fetched_at": "2026-12-29T23:30:25.564669+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -1383,7 +1383,7 @@
       "metal": "Gold",
       "city": "Gujarat",
       "url": "https://www.policybazaar.com/gold-rate/gujarat/",
-      "fetched_at": "2026-12-29T15:04:41.325683+05:30",
+      "fetched_at": "2026-12-29T23:30:25.744480+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12231.0,
@@ -1409,7 +1409,7 @@
       "metal": "Gold",
       "city": "Bhubaneswar",
       "url": "https://www.policybazaar.com/gold-rate/bhubaneswar/",
-      "fetched_at": "2026-12-29T15:04:41.416834+05:30",
+      "fetched_at": "2026-12-29T23:30:26.379878+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -1435,7 +1435,7 @@
       "metal": "Gold",
       "city": "Pondicherry",
       "url": "https://www.policybazaar.com/gold-rate/pondicherry/",
-      "fetched_at": "2026-12-29T15:04:42.008282+05:30",
+      "fetched_at": "2026-12-29T23:30:27.095106+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -1461,7 +1461,7 @@
       "metal": "Gold",
       "city": "Goa",
       "url": "https://www.policybazaar.com/gold-rate/goa/",
-      "fetched_at": "2026-12-29T15:04:42.463783+05:30",
+      "fetched_at": "2026-12-29T23:30:27.258600+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12238.0,
@@ -1487,7 +1487,7 @@
       "metal": "Gold",
       "city": "Kerala",
       "url": "https://www.policybazaar.com/gold-rate/kerala/",
-      "fetched_at": "2026-12-29T15:04:42.704407+05:30",
+      "fetched_at": "2026-12-29T23:30:27.542795+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -1513,7 +1513,7 @@
       "metal": "Gold",
       "city": "Karnataka",
       "url": "https://www.policybazaar.com/gold-rate/karnataka/",
-      "fetched_at": "2026-12-29T15:04:43.035894+05:30",
+      "fetched_at": "2026-12-29T23:30:28.828567+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12238.0,
@@ -1539,7 +1539,7 @@
       "metal": "Gold",
       "city": "Abohar",
       "url": "https://www.policybazaar.com/gold-rate/abohar/",
-      "fetched_at": "2026-12-29T15:04:43.536047+05:30",
+      "fetched_at": "2026-12-29T23:30:28.994796+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -1565,7 +1565,7 @@
       "metal": "Gold",
       "city": "Adilabad",
       "url": "https://www.policybazaar.com/gold-rate/adilabad/",
-      "fetched_at": "2026-12-29T15:04:43.953652+05:30",
+      "fetched_at": "2026-12-29T23:30:29.821803+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -1591,7 +1591,7 @@
       "metal": "Gold",
       "city": "Adoni",
       "url": "https://www.policybazaar.com/gold-rate/adoni/",
-      "fetched_at": "2026-12-29T15:04:45.069296+05:30",
+      "fetched_at": "2026-12-29T23:30:29.992305+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -1617,7 +1617,7 @@
       "metal": "Gold",
       "city": "Agartala",
       "url": "https://www.policybazaar.com/gold-rate/agartala/",
-      "fetched_at": "2026-12-29T15:04:45.078705+05:30",
+      "fetched_at": "2026-12-29T23:30:30.055867+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -1643,7 +1643,7 @@
       "metal": "Gold",
       "city": "Agra",
       "url": "https://www.policybazaar.com/gold-rate/agra/",
-      "fetched_at": "2026-12-29T15:04:45.475859+05:30",
+      "fetched_at": "2026-12-29T23:30:30.969604+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -1669,7 +1669,7 @@
       "metal": "Gold",
       "city": "Aizawl",
       "url": "https://www.policybazaar.com/gold-rate/aizawl/",
-      "fetched_at": "2026-12-29T15:04:46.126971+05:30",
+      "fetched_at": "2026-12-29T23:30:31.119275+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -1695,7 +1695,7 @@
       "metal": "Gold",
       "city": "Ajmer",
       "url": "https://www.policybazaar.com/gold-rate/ajmer/",
-      "fetched_at": "2026-12-29T15:04:46.482739+05:30",
+      "fetched_at": "2026-12-29T23:30:31.627427+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12231.0,
@@ -1721,7 +1721,7 @@
       "metal": "Gold",
       "city": "Akola",
       "url": "https://www.policybazaar.com/gold-rate/akola/",
-      "fetched_at": "2026-12-29T15:04:46.616635+05:30",
+      "fetched_at": "2026-12-29T23:30:32.068829+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -1747,7 +1747,7 @@
       "metal": "Gold",
       "city": "Aligarh",
       "url": "https://www.policybazaar.com/gold-rate/aligarh/",
-      "fetched_at": "2026-12-29T15:04:47.133698+05:30",
+      "fetched_at": "2026-12-29T23:30:32.147931+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -1773,7 +1773,7 @@
       "metal": "Gold",
       "city": "Allahabad",
       "url": "https://www.policybazaar.com/gold-rate/allahabad/",
-      "fetched_at": "2026-12-29T15:04:47.258355+05:30",
+      "fetched_at": "2026-12-29T23:30:32.285536+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -1799,7 +1799,7 @@
       "metal": "Gold",
       "city": "Alwar",
       "url": "https://www.policybazaar.com/gold-rate/alwar/",
-      "fetched_at": "2026-12-29T15:04:47.703348+05:30",
+      "fetched_at": "2026-12-29T23:30:32.802955+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12231.0,
@@ -1825,7 +1825,7 @@
       "metal": "Gold",
       "city": "Ambala",
       "url": "https://www.policybazaar.com/gold-rate/ambala/",
-      "fetched_at": "2026-12-29T15:04:47.755264+05:30",
+      "fetched_at": "2026-12-29T23:30:33.780462+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -1851,7 +1851,7 @@
       "metal": "Gold",
       "city": "Ambarnath",
       "url": "https://www.policybazaar.com/gold-rate/ambarnath/",
-      "fetched_at": "2026-12-29T15:04:48.414929+05:30",
+      "fetched_at": "2026-12-29T23:30:33.802939+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -1877,7 +1877,7 @@
       "metal": "Gold",
       "city": "Ambikapur",
       "url": "https://www.policybazaar.com/gold-rate/ambikapur/",
-      "fetched_at": "2026-12-29T15:04:48.641641+05:30",
+      "fetched_at": "2026-12-29T23:30:34.737080+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -1903,7 +1903,7 @@
       "metal": "Gold",
       "city": "Ambur",
       "url": "https://www.policybazaar.com/gold-rate/ambur/",
-      "fetched_at": "2026-12-29T15:04:48.930715+05:30",
+      "fetched_at": "2026-12-29T23:30:35.031824+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -1929,7 +1929,7 @@
       "metal": "Gold",
       "city": "Amravati",
       "url": "https://www.policybazaar.com/gold-rate/amravati/",
-      "fetched_at": "2026-12-29T15:04:49.215445+05:30",
+      "fetched_at": "2026-12-29T23:30:35.147868+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -1955,7 +1955,7 @@
       "metal": "Gold",
       "city": "Amreli",
       "url": "https://www.policybazaar.com/gold-rate/amreli/",
-      "fetched_at": "2026-12-29T15:04:50.278748+05:30",
+      "fetched_at": "2026-12-29T23:30:35.578828+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12231.0,
@@ -1981,7 +1981,7 @@
       "metal": "Gold",
       "city": "Amritsar",
       "url": "https://www.policybazaar.com/gold-rate/amritsar/",
-      "fetched_at": "2026-12-29T15:04:50.357099+05:30",
+      "fetched_at": "2026-12-29T23:30:36.412163+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -2007,7 +2007,7 @@
       "metal": "Gold",
       "city": "Anand",
       "url": "https://www.policybazaar.com/gold-rate/anand/",
-      "fetched_at": "2026-12-29T15:04:50.652691+05:30",
+      "fetched_at": "2026-12-29T23:30:37.259800+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12231.0,
@@ -2033,7 +2033,7 @@
       "metal": "Gold",
       "city": "Anantapur",
       "url": "https://www.policybazaar.com/gold-rate/anantapur/",
-      "fetched_at": "2026-12-29T15:04:50.709329+05:30",
+      "fetched_at": "2026-12-29T23:30:37.347596+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -2059,7 +2059,7 @@
       "metal": "Gold",
       "city": "Asansol",
       "url": "https://www.policybazaar.com/gold-rate/asansol/",
-      "fetched_at": "2026-12-29T15:04:51.743765+05:30",
+      "fetched_at": "2026-12-29T23:30:37.805951+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -2085,7 +2085,7 @@
       "metal": "Gold",
       "city": "Aurangabad",
       "url": "https://www.policybazaar.com/gold-rate/aurangabad/",
-      "fetched_at": "2026-12-29T15:04:52.078116+05:30",
+      "fetched_at": "2026-12-29T23:30:38.094945+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -2111,7 +2111,7 @@
       "metal": "Gold",
       "city": "Badlapur",
       "url": "https://www.policybazaar.com/gold-rate/badlapur/",
-      "fetched_at": "2026-12-29T15:04:52.289453+05:30",
+      "fetched_at": "2026-12-29T23:30:38.531148+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -2137,7 +2137,7 @@
       "metal": "Gold",
       "city": "Bagalkot",
       "url": "https://www.policybazaar.com/gold-rate/bagalkot/",
-      "fetched_at": "2026-12-29T15:04:52.713754+05:30",
+      "fetched_at": "2026-12-29T23:30:38.955944+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12238.0,
@@ -2163,7 +2163,7 @@
       "metal": "Gold",
       "city": "Bahadurgarh",
       "url": "https://www.policybazaar.com/gold-rate/bahadurgarh/",
-      "fetched_at": "2026-12-29T15:04:53.782552+05:30",
+      "fetched_at": "2026-12-29T23:30:39.548365+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -2189,7 +2189,7 @@
       "metal": "Gold",
       "city": "Balurghat",
       "url": "https://www.policybazaar.com/gold-rate/balurghat/",
-      "fetched_at": "2026-12-29T15:04:53.787297+05:30",
+      "fetched_at": "2026-12-29T23:30:40.300473+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -2215,7 +2215,7 @@
       "metal": "Gold",
       "city": "Bankura",
       "url": "https://www.policybazaar.com/gold-rate/bankura/",
-      "fetched_at": "2026-12-29T15:04:54.158344+05:30",
+      "fetched_at": "2026-12-29T23:30:41.079286+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -2241,7 +2241,7 @@
       "metal": "Gold",
       "city": "Bareilly",
       "url": "https://www.policybazaar.com/gold-rate/bareilly/",
-      "fetched_at": "2026-12-29T15:04:55.023287+05:30",
+      "fetched_at": "2026-12-29T23:30:41.088599+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -2267,7 +2267,7 @@
       "metal": "Gold",
       "city": "Barnala",
       "url": "https://www.policybazaar.com/gold-rate/barnala/",
-      "fetched_at": "2026-12-29T15:04:55.231335+05:30",
+      "fetched_at": "2026-12-29T23:30:41.110606+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -2293,7 +2293,7 @@
       "metal": "Gold",
       "city": "Barshi",
       "url": "https://www.policybazaar.com/gold-rate/barshi/",
-      "fetched_at": "2026-12-29T15:04:55.335642+05:30",
+      "fetched_at": "2026-12-29T23:30:41.297833+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -2319,7 +2319,7 @@
       "metal": "Gold",
       "city": "Batala",
       "url": "https://www.policybazaar.com/gold-rate/batala/",
-      "fetched_at": "2026-12-29T15:04:55.444541+05:30",
+      "fetched_at": "2026-12-29T23:30:42.053524+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -2345,7 +2345,7 @@
       "metal": "Gold",
       "city": "Bathinda",
       "url": "https://www.policybazaar.com/gold-rate/bathinda/",
-      "fetched_at": "2026-12-29T15:04:56.417349+05:30",
+      "fetched_at": "2026-12-29T23:30:42.470398+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -2371,7 +2371,7 @@
       "metal": "Gold",
       "city": "Beawar",
       "url": "https://www.policybazaar.com/gold-rate/beawar/",
-      "fetched_at": "2026-12-29T15:04:56.438039+05:30",
+      "fetched_at": "2026-12-29T23:30:43.305935+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12231.0,
@@ -2397,7 +2397,7 @@
       "metal": "Gold",
       "city": "Belgaum",
       "url": "https://www.policybazaar.com/gold-rate/belgaum/",
-      "fetched_at": "2026-12-29T15:04:56.947934+05:30",
+      "fetched_at": "2026-12-29T23:30:43.369298+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12238.0,
@@ -2423,7 +2423,7 @@
       "metal": "Gold",
       "city": "Bellary",
       "url": "https://www.policybazaar.com/gold-rate/bellary/",
-      "fetched_at": "2026-12-29T15:04:57.216450+05:30",
+      "fetched_at": "2026-12-29T23:30:43.390528+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12238.0,
@@ -2449,7 +2449,7 @@
       "metal": "Gold",
       "city": "Betul",
       "url": "https://www.policybazaar.com/gold-rate/betul/",
-      "fetched_at": "2026-12-29T15:04:57.443571+05:30",
+      "fetched_at": "2026-12-29T23:30:44.687403+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -2475,7 +2475,7 @@
       "metal": "Gold",
       "city": "Bhadrak",
       "url": "https://www.policybazaar.com/gold-rate/bhadrak/",
-      "fetched_at": "2026-12-29T15:04:57.505225+05:30",
+      "fetched_at": "2026-12-29T23:30:44.838191+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -2501,7 +2501,7 @@
       "metal": "Gold",
       "city": "Bhagalpur",
       "url": "https://www.policybazaar.com/gold-rate/bhagalpur/",
-      "fetched_at": "2026-12-29T15:04:58.167809+05:30",
+      "fetched_at": "2026-12-29T23:30:44.955273+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -2527,7 +2527,7 @@
       "metal": "Gold",
       "city": "Bharatpur",
       "url": "https://www.policybazaar.com/gold-rate/bharatpur/",
-      "fetched_at": "2026-12-29T15:04:58.957949+05:30",
+      "fetched_at": "2026-12-29T23:30:45.726909+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12231.0,
@@ -2553,7 +2553,7 @@
       "metal": "Gold",
       "city": "Bharuch",
       "url": "https://www.policybazaar.com/gold-rate/bharuch/",
-      "fetched_at": "2026-12-29T15:04:59.383722+05:30",
+      "fetched_at": "2026-12-29T23:30:46.065141+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12231.0,
@@ -2579,7 +2579,7 @@
       "metal": "Gold",
       "city": "Bhavnagar",
       "url": "https://www.policybazaar.com/gold-rate/bhavnagar/",
-      "fetched_at": "2026-12-29T15:04:59.771066+05:30",
+      "fetched_at": "2026-12-29T23:30:46.170459+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12231.0,
@@ -2605,7 +2605,7 @@
       "metal": "Gold",
       "city": "Bhilwara",
       "url": "https://www.policybazaar.com/gold-rate/bhilwara/",
-      "fetched_at": "2026-12-29T15:04:59.808337+05:30",
+      "fetched_at": "2026-12-29T23:30:47.265957+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12231.0,
@@ -2631,7 +2631,7 @@
       "metal": "Gold",
       "city": "Bhimavaram",
       "url": "https://www.policybazaar.com/gold-rate/bhimavaram/",
-      "fetched_at": "2026-12-29T15:05:00.755435+05:30",
+      "fetched_at": "2026-12-29T23:30:47.690019+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -2657,7 +2657,7 @@
       "metal": "Gold",
       "city": "Bhind",
       "url": "https://www.policybazaar.com/gold-rate/bhind/",
-      "fetched_at": "2026-12-29T15:05:00.873030+05:30",
+      "fetched_at": "2026-12-29T23:30:47.706067+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -2683,7 +2683,7 @@
       "metal": "Gold",
       "city": "Bhiwadi",
       "url": "https://www.policybazaar.com/gold-rate/bhiwadi/",
-      "fetched_at": "2026-12-29T15:05:01.267761+05:30",
+      "fetched_at": "2026-12-29T23:30:47.919182+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12231.0,
@@ -2709,7 +2709,7 @@
       "metal": "Gold",
       "city": "Bhiwandi",
       "url": "https://www.policybazaar.com/gold-rate/bhiwandi/",
-      "fetched_at": "2026-12-29T15:05:01.907801+05:30",
+      "fetched_at": "2026-12-29T23:30:49.232944+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -2735,7 +2735,7 @@
       "metal": "Gold",
       "city": "Bhiwani",
       "url": "https://www.policybazaar.com/gold-rate/bhiwani/",
-      "fetched_at": "2026-12-29T15:05:02.377009+05:30",
+      "fetched_at": "2026-12-29T23:30:49.264387+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -2761,7 +2761,7 @@
       "metal": "Gold",
       "city": "Bhopal",
       "url": "https://www.policybazaar.com/gold-rate/bhopal/",
-      "fetched_at": "2026-12-29T15:05:02.638755+05:30",
+      "fetched_at": "2026-12-29T23:30:49.351790+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -2787,7 +2787,7 @@
       "metal": "Gold",
       "city": "Bhuj",
       "url": "https://www.policybazaar.com/gold-rate/bhuj/",
-      "fetched_at": "2026-12-29T15:05:03.258683+05:30",
+      "fetched_at": "2026-12-29T23:30:50.177109+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12231.0,
@@ -2813,7 +2813,7 @@
       "metal": "Gold",
       "city": "Bhusawal",
       "url": "https://www.policybazaar.com/gold-rate/bhusawal/",
-      "fetched_at": "2026-12-29T15:05:03.669397+05:30",
+      "fetched_at": "2026-12-29T23:30:50.422446+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -2839,7 +2839,7 @@
       "metal": "Gold",
       "city": "Bidar",
       "url": "https://www.policybazaar.com/gold-rate/bidar/",
-      "fetched_at": "2026-12-29T15:05:03.726969+05:30",
+      "fetched_at": "2026-12-29T23:30:50.740958+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12238.0,
@@ -2865,7 +2865,7 @@
       "metal": "Gold",
       "city": "Bikaner",
       "url": "https://www.policybazaar.com/gold-rate/bikaner/",
-      "fetched_at": "2026-12-29T15:05:04.343167+05:30",
+      "fetched_at": "2026-12-29T23:30:51.488828+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12231.0,
@@ -2891,7 +2891,7 @@
       "metal": "Gold",
       "city": "Bilaspur",
       "url": "https://www.policybazaar.com/gold-rate/bilaspur/",
-      "fetched_at": "2026-12-29T15:05:05.042986+05:30",
+      "fetched_at": "2026-12-29T23:30:52.389542+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -2917,7 +2917,7 @@
       "metal": "Gold",
       "city": "Budaun",
       "url": "https://www.policybazaar.com/gold-rate/budaun/",
-      "fetched_at": "2026-12-29T15:05:05.252965+05:30",
+      "fetched_at": "2026-12-29T23:30:52.392622+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -2943,7 +2943,7 @@
       "metal": "Gold",
       "city": "Burhanpur",
       "url": "https://www.policybazaar.com/gold-rate/burhanpur/",
-      "fetched_at": "2026-12-29T15:05:05.312172+05:30",
+      "fetched_at": "2026-12-29T23:30:52.473775+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -2969,7 +2969,7 @@
       "metal": "Gold",
       "city": "Chandigarh",
       "url": "https://www.policybazaar.com/gold-rate/chandigarh/",
-      "fetched_at": "2026-12-29T15:05:05.411638+05:30",
+      "fetched_at": "2026-12-29T23:30:52.812826+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -2995,7 +2995,7 @@
       "metal": "Gold",
       "city": "Chandrapur",
       "url": "https://www.policybazaar.com/gold-rate/chandrapur/",
-      "fetched_at": "2026-12-29T15:05:06.370356+05:30",
+      "fetched_at": "2026-12-29T23:30:54.195424+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -3021,7 +3021,7 @@
       "metal": "Gold",
       "city": "Chennai",
       "url": "https://www.policybazaar.com/gold-rate/chennai/",
-      "fetched_at": "2026-12-29T15:05:07.056187+05:30",
+      "fetched_at": "2026-12-29T23:30:54.380686+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -3047,7 +3047,7 @@
       "metal": "Gold",
       "city": "Chhindwara",
       "url": "https://www.policybazaar.com/gold-rate/chhindwara/",
-      "fetched_at": "2026-12-29T15:05:07.241905+05:30",
+      "fetched_at": "2026-12-29T23:30:54.507486+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -3073,7 +3073,7 @@
       "metal": "Gold",
       "city": "Chikmagalur",
       "url": "https://www.policybazaar.com/gold-rate/chikmagalur/",
-      "fetched_at": "2026-12-29T15:05:07.793665+05:30",
+      "fetched_at": "2026-12-29T23:30:54.706755+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12238.0,
@@ -3099,7 +3099,7 @@
       "metal": "Gold",
       "city": "Chilakaluripet",
       "url": "https://www.policybazaar.com/gold-rate/chilakaluripet/",
-      "fetched_at": "2026-12-29T15:05:08.262851+05:30",
+      "fetched_at": "2026-12-29T23:30:55.350045+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -3125,7 +3125,7 @@
       "metal": "Gold",
       "city": "Chitradurga",
       "url": "https://www.policybazaar.com/gold-rate/chitradurga/",
-      "fetched_at": "2026-12-29T15:05:08.482513+05:30",
+      "fetched_at": "2026-12-29T23:30:55.762414+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12238.0,
@@ -3151,7 +3151,7 @@
       "metal": "Gold",
       "city": "Chittoor",
       "url": "https://www.policybazaar.com/gold-rate/chittoor/",
-      "fetched_at": "2026-12-29T15:05:08.910277+05:30",
+      "fetched_at": "2026-12-29T23:30:56.537361+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -3177,7 +3177,7 @@
       "metal": "Gold",
       "city": "Coimbatore",
       "url": "https://www.policybazaar.com/gold-rate/coimbatore/",
-      "fetched_at": "2026-12-29T15:05:09.221247+05:30",
+      "fetched_at": "2026-12-29T23:30:56.564981+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -3203,7 +3203,7 @@
       "metal": "Gold",
       "city": "Cuddalore",
       "url": "https://www.policybazaar.com/gold-rate/cuddalore/",
-      "fetched_at": "2026-12-29T15:05:09.298060+05:30",
+      "fetched_at": "2026-12-29T23:30:56.688805+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -3229,7 +3229,7 @@
       "metal": "Gold",
       "city": "Cuttack",
       "url": "https://www.policybazaar.com/gold-rate/cuttack/",
-      "fetched_at": "2026-12-29T15:05:09.652158+05:30",
+      "fetched_at": "2026-12-29T23:30:57.082152+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -3255,7 +3255,7 @@
       "metal": "Gold",
       "city": "Deesa",
       "url": "https://www.policybazaar.com/gold-rate/deesa/",
-      "fetched_at": "2026-12-29T15:05:10.007717+05:30",
+      "fetched_at": "2026-12-29T23:30:57.846732+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12231.0,
@@ -3281,7 +3281,7 @@
       "metal": "Gold",
       "city": "Dehradun",
       "url": "https://www.policybazaar.com/gold-rate/dehradun/",
-      "fetched_at": "2026-12-29T15:05:10.938273+05:30",
+      "fetched_at": "2026-12-29T23:30:58.548850+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -3307,7 +3307,7 @@
       "metal": "Gold",
       "city": "Delhi",
       "url": "https://www.policybazaar.com/gold-rate/delhi/",
-      "fetched_at": "2026-12-29T15:05:11.315683+05:30",
+      "fetched_at": "2026-12-29T23:30:58.611746+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -3333,7 +3333,7 @@
       "metal": "Gold",
       "city": "Deoghar",
       "url": "https://www.policybazaar.com/gold-rate/deoghar/",
-      "fetched_at": "2026-12-29T15:05:11.390236+05:30",
+      "fetched_at": "2026-12-29T23:30:58.855827+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -3359,7 +3359,7 @@
       "metal": "Gold",
       "city": "Dewas",
       "url": "https://www.policybazaar.com/gold-rate/dewas/",
-      "fetched_at": "2026-12-29T15:05:11.554256+05:30",
+      "fetched_at": "2026-12-29T23:31:00.028757+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -3385,7 +3385,7 @@
       "metal": "Gold",
       "city": "Dhanbad",
       "url": "https://www.policybazaar.com/gold-rate/dhanbad/",
-      "fetched_at": "2026-12-29T15:05:12.769390+05:30",
+      "fetched_at": "2026-12-29T23:31:00.236195+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -3411,7 +3411,7 @@
       "metal": "Gold",
       "city": "Dharmavaram",
       "url": "https://www.policybazaar.com/gold-rate/dharmavaram/",
-      "fetched_at": "2026-12-29T15:05:12.930553+05:30",
+      "fetched_at": "2026-12-29T23:31:00.545427+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -3437,7 +3437,7 @@
       "metal": "Gold",
       "city": "Dhule",
       "url": "https://www.policybazaar.com/gold-rate/dhule/",
-      "fetched_at": "2026-12-29T15:05:12.978659+05:30",
+      "fetched_at": "2026-12-29T23:31:00.721451+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -3463,7 +3463,7 @@
       "metal": "Gold",
       "city": "Dibrugarh",
       "url": "https://www.policybazaar.com/gold-rate/dibrugarh/",
-      "fetched_at": "2026-12-29T15:05:12.988419+05:30",
+      "fetched_at": "2026-12-29T23:31:01.790657+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -3489,7 +3489,7 @@
       "metal": "Gold",
       "city": "Dindigul",
       "url": "https://www.policybazaar.com/gold-rate/dindigul/",
-      "fetched_at": "2026-12-29T15:05:14.096249+05:30",
+      "fetched_at": "2026-12-29T23:31:02.122864+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -3515,7 +3515,7 @@
       "metal": "Gold",
       "city": "Durgapur",
       "url": "https://www.policybazaar.com/gold-rate/durgapur/",
-      "fetched_at": "2026-12-29T15:05:14.526524+05:30",
+      "fetched_at": "2026-12-29T23:31:02.147947+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -3541,7 +3541,7 @@
       "metal": "Gold",
       "city": "Eluru",
       "url": "https://www.policybazaar.com/gold-rate/eluru/",
-      "fetched_at": "2026-12-29T15:05:14.835562+05:30",
+      "fetched_at": "2026-12-29T23:31:02.344766+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -3567,7 +3567,7 @@
       "metal": "Gold",
       "city": "Erode",
       "url": "https://www.policybazaar.com/gold-rate/erode/",
-      "fetched_at": "2026-12-29T15:05:14.966090+05:30",
+      "fetched_at": "2026-12-29T23:31:03.267100+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -3593,7 +3593,7 @@
       "metal": "Gold",
       "city": "Faridabad",
       "url": "https://www.policybazaar.com/gold-rate/faridabad/",
-      "fetched_at": "2026-12-29T15:05:16.218123+05:30",
+      "fetched_at": "2026-12-29T23:31:03.533637+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -3619,7 +3619,7 @@
       "metal": "Gold",
       "city": "Firozabad",
       "url": "https://www.policybazaar.com/gold-rate/firozabad/",
-      "fetched_at": "2026-12-29T15:05:16.321264+05:30",
+      "fetched_at": "2026-12-29T23:31:03.821641+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -3645,7 +3645,7 @@
       "metal": "Gold",
       "city": "Gandhidham",
       "url": "https://www.policybazaar.com/gold-rate/gandhidham/",
-      "fetched_at": "2026-12-29T15:05:16.585678+05:30",
+      "fetched_at": "2026-12-29T23:31:04.167469+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12231.0,
@@ -3671,7 +3671,7 @@
       "metal": "Gold",
       "city": "Gandhinagar",
       "url": "https://www.policybazaar.com/gold-rate/gandhinagar/",
-      "fetched_at": "2026-12-29T15:05:16.923925+05:30",
+      "fetched_at": "2026-12-29T23:31:05.429772+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12231.0,
@@ -3697,7 +3697,7 @@
       "metal": "Gold",
       "city": "Gaya",
       "url": "https://www.policybazaar.com/gold-rate/gaya/",
-      "fetched_at": "2026-12-29T15:05:17.984526+05:30",
+      "fetched_at": "2026-12-29T23:31:05.442228+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -3723,7 +3723,7 @@
       "metal": "Gold",
       "city": "Giridih",
       "url": "https://www.policybazaar.com/gold-rate/giridih/",
-      "fetched_at": "2026-12-29T15:05:18.067110+05:30",
+      "fetched_at": "2026-12-29T23:31:05.461505+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -3749,7 +3749,7 @@
       "metal": "Gold",
       "city": "Godhra",
       "url": "https://www.policybazaar.com/gold-rate/godhra/",
-      "fetched_at": "2026-12-29T15:05:18.731028+05:30",
+      "fetched_at": "2026-12-29T23:31:05.906923+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12231.0,
@@ -3775,7 +3775,7 @@
       "metal": "Gold",
       "city": "Gorakhpur",
       "url": "https://www.policybazaar.com/gold-rate/gorakhpur/",
-      "fetched_at": "2026-12-29T15:05:18.780029+05:30",
+      "fetched_at": "2026-12-29T23:31:06.811230+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -3801,7 +3801,7 @@
       "metal": "Gold",
       "city": "Gudivada",
       "url": "https://www.policybazaar.com/gold-rate/gudivada/",
-      "fetched_at": "2026-12-29T15:05:19.072007+05:30",
+      "fetched_at": "2026-12-29T23:31:07.256151+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -3827,7 +3827,7 @@
       "metal": "Gold",
       "city": "Guna",
       "url": "https://www.policybazaar.com/gold-rate/guna/",
-      "fetched_at": "2026-12-29T15:05:19.918950+05:30",
+      "fetched_at": "2026-12-29T23:31:07.634432+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -3853,7 +3853,7 @@
       "metal": "Gold",
       "city": "Guntakal",
       "url": "https://www.policybazaar.com/gold-rate/guntakal/",
-      "fetched_at": "2026-12-29T15:05:20.436113+05:30",
+      "fetched_at": "2026-12-29T23:31:08.241642+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -3879,7 +3879,7 @@
       "metal": "Gold",
       "city": "Guntur",
       "url": "https://www.policybazaar.com/gold-rate/guntur/",
-      "fetched_at": "2026-12-29T15:05:20.470680+05:30",
+      "fetched_at": "2026-12-29T23:31:08.253094+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -3905,7 +3905,7 @@
       "metal": "Gold",
       "city": "Gurgaon",
       "url": "https://www.policybazaar.com/gold-rate/gurgaon/",
-      "fetched_at": "2026-12-29T15:05:20.944741+05:30",
+      "fetched_at": "2026-12-29T23:31:08.451896+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -3931,7 +3931,7 @@
       "metal": "Gold",
       "city": "Guwahati",
       "url": "https://www.policybazaar.com/gold-rate/guwahati/",
-      "fetched_at": "2026-12-29T15:05:21.520277+05:30",
+      "fetched_at": "2026-12-29T23:31:08.691221+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -3957,7 +3957,7 @@
       "metal": "Gold",
       "city": "Gwalior",
       "url": "https://www.policybazaar.com/gold-rate/gwalior/",
-      "fetched_at": "2026-12-29T15:05:21.633084+05:30",
+      "fetched_at": "2026-12-29T23:31:09.624615+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -3983,7 +3983,7 @@
       "metal": "Gold",
       "city": "Hanumangarh",
       "url": "https://www.policybazaar.com/gold-rate/hanumangarh/",
-      "fetched_at": "2026-12-29T15:05:22.401651+05:30",
+      "fetched_at": "2026-12-29T23:31:09.771965+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12231.0,
@@ -4009,7 +4009,7 @@
       "metal": "Gold",
       "city": "Hassan",
       "url": "https://www.policybazaar.com/gold-rate/hassan/",
-      "fetched_at": "2026-12-29T15:05:22.958743+05:30",
+      "fetched_at": "2026-12-29T23:31:10.862585+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12238.0,
@@ -4035,7 +4035,7 @@
       "metal": "Gold",
       "city": "Hindupur",
       "url": "https://www.policybazaar.com/gold-rate/hindupur/",
-      "fetched_at": "2026-12-29T15:05:23.167775+05:30",
+      "fetched_at": "2026-12-29T23:31:10.879192+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -4061,7 +4061,7 @@
       "metal": "Gold",
       "city": "Hinganghat",
       "url": "https://www.policybazaar.com/gold-rate/hinganghat/",
-      "fetched_at": "2026-12-29T15:05:23.380995+05:30",
+      "fetched_at": "2026-12-29T23:31:11.402011+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -4087,7 +4087,7 @@
       "metal": "Gold",
       "city": "Hisar",
       "url": "https://www.policybazaar.com/gold-rate/hisar/",
-      "fetched_at": "2026-12-29T15:05:24.284256+05:30",
+      "fetched_at": "2026-12-29T23:31:11.660520+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -4113,7 +4113,7 @@
       "metal": "Gold",
       "city": "Hoshiarpur",
       "url": "https://www.policybazaar.com/gold-rate/hoshiarpur/",
-      "fetched_at": "2026-12-29T15:05:24.425987+05:30",
+      "fetched_at": "2026-12-29T23:31:12.173013+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -4139,7 +4139,7 @@
       "metal": "Gold",
       "city": "Hospet",
       "url": "https://www.policybazaar.com/gold-rate/hospet/",
-      "fetched_at": "2026-12-29T15:05:24.636918+05:30",
+      "fetched_at": "2026-12-29T23:31:12.528984+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12238.0,
@@ -4165,7 +4165,7 @@
       "metal": "Gold",
       "city": "Hosur",
       "url": "https://www.policybazaar.com/gold-rate/hosur/",
-      "fetched_at": "2026-12-29T15:05:25.049643+05:30",
+      "fetched_at": "2026-12-29T23:31:12.910460+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -4191,7 +4191,7 @@
       "metal": "Gold",
       "city": "Ichalkaranji",
       "url": "https://www.policybazaar.com/gold-rate/ichalkaranji/",
-      "fetched_at": "2026-12-29T15:05:25.461254+05:30",
+      "fetched_at": "2026-12-29T23:31:13.374709+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -4217,7 +4217,7 @@
       "metal": "Gold",
       "city": "Imphal",
       "url": "https://www.policybazaar.com/gold-rate/imphal/",
-      "fetched_at": "2026-12-29T15:05:25.831879+05:30",
+      "fetched_at": "2026-12-29T23:31:14.036750+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -4243,7 +4243,7 @@
       "metal": "Gold",
       "city": "Indore",
       "url": "https://www.policybazaar.com/gold-rate/indore/",
-      "fetched_at": "2026-12-29T15:05:26.550144+05:30",
+      "fetched_at": "2026-12-29T23:31:14.524963+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -4269,7 +4269,7 @@
       "metal": "Gold",
       "city": "Jabalpur",
       "url": "https://www.policybazaar.com/gold-rate/jabalpur/",
-      "fetched_at": "2026-12-29T15:05:26.844423+05:30",
+      "fetched_at": "2026-12-29T23:31:14.737866+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -4295,7 +4295,7 @@
       "metal": "Gold",
       "city": "Jagdalpur",
       "url": "https://www.policybazaar.com/gold-rate/jagdalpur/",
-      "fetched_at": "2026-12-29T15:05:27.512524+05:30",
+      "fetched_at": "2026-12-29T23:31:15.005222+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -4321,7 +4321,7 @@
       "metal": "Gold",
       "city": "Jaipur",
       "url": "https://www.policybazaar.com/gold-rate/jaipur/",
-      "fetched_at": "2026-12-29T15:05:27.695241+05:30",
+      "fetched_at": "2026-12-29T23:31:16.456862+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12231.0,
@@ -4347,7 +4347,7 @@
       "metal": "Gold",
       "city": "Jalandhar",
       "url": "https://www.policybazaar.com/gold-rate/jalandhar/",
-      "fetched_at": "2026-12-29T15:05:27.762164+05:30",
+      "fetched_at": "2026-12-29T23:31:16.495974+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -4373,7 +4373,7 @@
       "metal": "Gold",
       "city": "Jalgaon",
       "url": "https://www.policybazaar.com/gold-rate/jalgaon/",
-      "fetched_at": "2026-12-29T15:05:28.326813+05:30",
+      "fetched_at": "2026-12-29T23:31:16.537851+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -4399,7 +4399,7 @@
       "metal": "Gold",
       "city": "Jalna",
       "url": "https://www.policybazaar.com/gold-rate/jalna/",
-      "fetched_at": "2026-12-29T15:05:28.936785+05:30",
+      "fetched_at": "2026-12-29T23:31:17.412007+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -4425,7 +4425,7 @@
       "metal": "Gold",
       "city": "Jalpaiguri",
       "url": "https://www.policybazaar.com/gold-rate/jalpaiguri/",
-      "fetched_at": "2026-12-29T15:05:29.024641+05:30",
+      "fetched_at": "2026-12-29T23:31:18.797921+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -4451,7 +4451,7 @@
       "metal": "Gold",
       "city": "Jammu",
       "url": "https://www.policybazaar.com/gold-rate/jammu/",
-      "fetched_at": "2026-12-29T15:05:29.492334+05:30",
+      "fetched_at": "2026-12-29T23:31:18.876693+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -4477,7 +4477,7 @@
       "metal": "Gold",
       "city": "Jamnagar",
       "url": "https://www.policybazaar.com/gold-rate/jamnagar/",
-      "fetched_at": "2026-12-29T15:05:30.625357+05:30",
+      "fetched_at": "2026-12-29T23:31:18.942994+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12231.0,
@@ -4503,7 +4503,7 @@
       "metal": "Gold",
       "city": "Jamshedpur",
       "url": "https://www.policybazaar.com/gold-rate/jamshedpur/",
-      "fetched_at": "2026-12-29T15:05:31.085049+05:30",
+      "fetched_at": "2026-12-29T23:31:19.172541+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -4529,7 +4529,7 @@
       "metal": "Gold",
       "city": "Jhansi",
       "url": "https://www.policybazaar.com/gold-rate/jhansi/",
-      "fetched_at": "2026-12-29T15:05:31.256086+05:30",
+      "fetched_at": "2026-12-29T23:31:20.707697+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -4555,7 +4555,7 @@
       "metal": "Gold",
       "city": "Jind",
       "url": "https://www.policybazaar.com/gold-rate/jind/",
-      "fetched_at": "2026-12-29T15:05:31.692374+05:30",
+      "fetched_at": "2026-12-29T23:31:20.837628+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -4581,7 +4581,7 @@
       "metal": "Gold",
       "city": "Jodhpur",
       "url": "https://www.policybazaar.com/gold-rate/jodhpur/",
-      "fetched_at": "2026-12-29T15:05:32.096521+05:30",
+      "fetched_at": "2026-12-29T23:31:20.858919+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12231.0,
@@ -4607,7 +4607,7 @@
       "metal": "Gold",
       "city": "Junagadh",
       "url": "https://www.policybazaar.com/gold-rate/junagadh/",
-      "fetched_at": "2026-12-29T15:05:32.896657+05:30",
+      "fetched_at": "2026-12-29T23:31:20.936210+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12231.0,
@@ -4633,7 +4633,7 @@
       "metal": "Gold",
       "city": "Kadapa",
       "url": "https://www.policybazaar.com/gold-rate/kadapa/",
-      "fetched_at": "2026-12-29T15:05:33.261968+05:30",
+      "fetched_at": "2026-12-29T23:31:22.288829+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -4659,7 +4659,7 @@
       "metal": "Gold",
       "city": "Kaithal",
       "url": "https://www.policybazaar.com/gold-rate/kaithal/",
-      "fetched_at": "2026-12-29T15:05:33.589830+05:30",
+      "fetched_at": "2026-12-29T23:31:22.407551+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -4685,7 +4685,7 @@
       "metal": "Gold",
       "city": "Kakinada",
       "url": "https://www.policybazaar.com/gold-rate/kakinada/",
-      "fetched_at": "2026-12-29T15:05:33.971044+05:30",
+      "fetched_at": "2026-12-29T23:31:22.491220+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -4711,7 +4711,7 @@
       "metal": "Gold",
       "city": "Kanpur",
       "url": "https://www.policybazaar.com/gold-rate/kanpur/",
-      "fetched_at": "2026-12-29T15:05:35.267360+05:30",
+      "fetched_at": "2026-12-29T23:31:22.836859+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -4737,7 +4737,7 @@
       "metal": "Gold",
       "city": "Karimnagar",
       "url": "https://www.policybazaar.com/gold-rate/karimnagar/",
-      "fetched_at": "2026-12-29T15:05:35.592095+05:30",
+      "fetched_at": "2026-12-29T23:31:23.453774+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -4763,7 +4763,7 @@
       "metal": "Gold",
       "city": "Karnal",
       "url": "https://www.policybazaar.com/gold-rate/karnal/",
-      "fetched_at": "2026-12-29T15:05:35.799034+05:30",
+      "fetched_at": "2026-12-29T23:31:23.578640+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -4789,7 +4789,7 @@
       "metal": "Gold",
       "city": "Khammam",
       "url": "https://www.policybazaar.com/gold-rate/khammam/",
-      "fetched_at": "2026-12-29T15:05:36.419172+05:30",
+      "fetched_at": "2026-12-29T23:31:23.633739+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -4815,7 +4815,7 @@
       "metal": "Gold",
       "city": "Khandwa",
       "url": "https://www.policybazaar.com/gold-rate/khandwa/",
-      "fetched_at": "2026-12-29T15:05:36.768356+05:30",
+      "fetched_at": "2026-12-29T23:31:25.137763+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -4841,7 +4841,7 @@
       "metal": "Gold",
       "city": "Khanna",
       "url": "https://www.policybazaar.com/gold-rate/khanna/",
-      "fetched_at": "2026-12-29T15:05:36.875225+05:30",
+      "fetched_at": "2026-12-29T23:31:25.200917+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -4867,7 +4867,7 @@
       "metal": "Gold",
       "city": "Kharagpur",
       "url": "https://www.policybazaar.com/gold-rate/kharagpur/",
-      "fetched_at": "2026-12-29T15:05:37.118382+05:30",
+      "fetched_at": "2026-12-29T23:31:25.527764+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -4893,7 +4893,7 @@
       "metal": "Gold",
       "city": "Khargone",
       "url": "https://www.policybazaar.com/gold-rate/khargone/",
-      "fetched_at": "2026-12-29T15:05:37.750258+05:30",
+      "fetched_at": "2026-12-29T23:31:25.893204+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -4919,7 +4919,7 @@
       "metal": "Gold",
       "city": "Kochi",
       "url": "https://www.policybazaar.com/gold-rate/kochi/",
-      "fetched_at": "2026-12-29T15:05:38.083017+05:30",
+      "fetched_at": "2026-12-29T23:31:26.513799+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -4945,7 +4945,7 @@
       "metal": "Gold",
       "city": "Kolar",
       "url": "https://www.policybazaar.com/gold-rate/kolar/",
-      "fetched_at": "2026-12-29T15:05:38.726380+05:30",
+      "fetched_at": "2026-12-29T23:31:27.062280+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12238.0,
@@ -4971,7 +4971,7 @@
       "metal": "Gold",
       "city": "Kolhapur",
       "url": "https://www.policybazaar.com/gold-rate/kolhapur/",
-      "fetched_at": "2026-12-29T15:05:38.777525+05:30",
+      "fetched_at": "2026-12-29T23:31:27.310455+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -4997,7 +4997,7 @@
       "metal": "Gold",
       "city": "Kolkata",
       "url": "https://www.policybazaar.com/gold-rate/kolkata/",
-      "fetched_at": "2026-12-29T15:05:39.716029+05:30",
+      "fetched_at": "2026-12-29T23:31:27.902569+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -5023,7 +5023,7 @@
       "metal": "Gold",
       "city": "Kollam",
       "url": "https://www.policybazaar.com/gold-rate/kollam/",
-      "fetched_at": "2026-12-29T15:05:39.843103+05:30",
+      "fetched_at": "2026-12-29T23:31:28.859287+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -5049,7 +5049,7 @@
       "metal": "Gold",
       "city": "Korba",
       "url": "https://www.policybazaar.com/gold-rate/korba/",
-      "fetched_at": "2026-12-29T15:05:40.569303+05:30",
+      "fetched_at": "2026-12-29T23:31:29.065403+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -5075,7 +5075,7 @@
       "metal": "Gold",
       "city": "Kota",
       "url": "https://www.policybazaar.com/gold-rate/kota/",
-      "fetched_at": "2026-12-29T15:05:40.980608+05:30",
+      "fetched_at": "2026-12-29T23:31:29.392675+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12231.0,
@@ -5101,7 +5101,7 @@
       "metal": "Gold",
       "city": "Kozhikode",
       "url": "https://www.policybazaar.com/gold-rate/kozhikode/",
-      "fetched_at": "2026-12-29T15:05:41.145382+05:30",
+      "fetched_at": "2026-12-29T23:31:29.617492+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -5127,7 +5127,7 @@
       "metal": "Gold",
       "city": "Kumbakonam",
       "url": "https://www.policybazaar.com/gold-rate/kumbakonam/",
-      "fetched_at": "2026-12-29T15:05:41.520501+05:30",
+      "fetched_at": "2026-12-29T23:31:30.851709+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -5153,7 +5153,7 @@
       "metal": "Gold",
       "city": "Kurnool",
       "url": "https://www.policybazaar.com/gold-rate/kurnool/",
-      "fetched_at": "2026-12-29T15:05:41.919317+05:30",
+      "fetched_at": "2026-12-29T23:31:31.332470+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -5179,7 +5179,7 @@
       "metal": "Gold",
       "city": "Latur",
       "url": "https://www.policybazaar.com/gold-rate/latur/",
-      "fetched_at": "2026-12-29T15:05:42.341292+05:30",
+      "fetched_at": "2026-12-29T23:31:31.489829+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -5205,7 +5205,7 @@
       "metal": "Gold",
       "city": "Lucknow",
       "url": "https://www.policybazaar.com/gold-rate/lucknow/",
-      "fetched_at": "2026-12-29T15:05:42.954660+05:30",
+      "fetched_at": "2026-12-29T23:31:31.867582+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -5231,7 +5231,7 @@
       "metal": "Gold",
       "city": "Ludhiana",
       "url": "https://www.policybazaar.com/gold-rate/ludhiana/",
-      "fetched_at": "2026-12-29T15:05:43.640756+05:30",
+      "fetched_at": "2026-12-29T23:31:32.311345+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -5257,7 +5257,7 @@
       "metal": "Gold",
       "city": "Machilipatnam",
       "url": "https://www.policybazaar.com/gold-rate/machilipatnam/",
-      "fetched_at": "2026-12-29T15:05:43.701914+05:30",
+      "fetched_at": "2026-12-29T23:31:32.747838+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -5283,7 +5283,7 @@
       "metal": "Gold",
       "city": "Madanapalle",
       "url": "https://www.policybazaar.com/gold-rate/madanapalle/",
-      "fetched_at": "2026-12-29T15:05:43.735197+05:30",
+      "fetched_at": "2026-12-29T23:31:33.285216+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -5309,7 +5309,7 @@
       "metal": "Gold",
       "city": "Madurai",
       "url": "https://www.policybazaar.com/gold-rate/madurai/",
-      "fetched_at": "2026-12-29T15:05:44.434727+05:30",
+      "fetched_at": "2026-12-29T23:31:33.953360+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -5335,7 +5335,7 @@
       "metal": "Gold",
       "city": "Maheshtala",
       "url": "https://www.policybazaar.com/gold-rate/maheshtala/",
-      "fetched_at": "2026-12-29T15:05:45.432315+05:30",
+      "fetched_at": "2026-12-29T23:31:34.269077+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -5361,7 +5361,7 @@
       "metal": "Gold",
       "city": "Malegaon",
       "url": "https://www.policybazaar.com/gold-rate/malegaon/",
-      "fetched_at": "2026-12-29T15:05:45.643777+05:30",
+      "fetched_at": "2026-12-29T23:31:34.913672+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -5387,7 +5387,7 @@
       "metal": "Gold",
       "city": "Malerkotla",
       "url": "https://www.policybazaar.com/gold-rate/malerkotla/",
-      "fetched_at": "2026-12-29T15:05:46.010424+05:30",
+      "fetched_at": "2026-12-29T23:31:35.280798+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -5413,7 +5413,7 @@
       "metal": "Gold",
       "city": "Mandsaur",
       "url": "https://www.policybazaar.com/gold-rate/mandsaur/",
-      "fetched_at": "2026-12-29T15:05:46.687316+05:30",
+      "fetched_at": "2026-12-29T23:31:35.481849+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -5439,7 +5439,7 @@
       "metal": "Gold",
       "city": "Mandya",
       "url": "https://www.policybazaar.com/gold-rate/mandya/",
-      "fetched_at": "2026-12-29T15:05:46.917403+05:30",
+      "fetched_at": "2026-12-29T23:31:36.593867+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12238.0,
@@ -5465,7 +5465,7 @@
       "metal": "Gold",
       "city": "Mangalore",
       "url": "https://www.policybazaar.com/gold-rate/mangalore/",
-      "fetched_at": "2026-12-29T15:05:47.264864+05:30",
+      "fetched_at": "2026-12-29T23:31:36.752717+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12238.0,
@@ -5491,7 +5491,7 @@
       "metal": "Gold",
       "city": "Mathura",
       "url": "https://www.policybazaar.com/gold-rate/mathura/",
-      "fetched_at": "2026-12-29T15:05:47.359437+05:30",
+      "fetched_at": "2026-12-29T23:31:36.757950+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -5517,7 +5517,7 @@
       "metal": "Gold",
       "city": "Meerut",
       "url": "https://www.policybazaar.com/gold-rate/meerut/",
-      "fetched_at": "2026-12-29T15:05:47.820954+05:30",
+      "fetched_at": "2026-12-29T23:31:37.422757+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -5543,7 +5543,7 @@
       "metal": "Gold",
       "city": "Miryalaguda",
       "url": "https://www.policybazaar.com/gold-rate/miryalaguda/",
-      "fetched_at": "2026-12-29T15:05:48.891870+05:30",
+      "fetched_at": "2026-12-29T23:31:38.529908+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -5569,7 +5569,7 @@
       "metal": "Gold",
       "city": "Moga",
       "url": "https://www.policybazaar.com/gold-rate/moga/",
-      "fetched_at": "2026-12-29T15:05:48.919869+05:30",
+      "fetched_at": "2026-12-29T23:31:38.745236+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -5595,7 +5595,7 @@
       "metal": "Gold",
       "city": "Moradabad",
       "url": "https://www.policybazaar.com/gold-rate/moradabad/",
-      "fetched_at": "2026-12-29T15:05:49.537745+05:30",
+      "fetched_at": "2026-12-29T23:31:39.081345+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -5621,7 +5621,7 @@
       "metal": "Gold",
       "city": "Morena",
       "url": "https://www.policybazaar.com/gold-rate/morena/",
-      "fetched_at": "2026-12-29T15:05:49.869452+05:30",
+      "fetched_at": "2026-12-29T23:31:39.133288+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -5647,7 +5647,7 @@
       "metal": "Gold",
       "city": "Murwara",
       "url": "https://www.policybazaar.com/gold-rate/murwara/",
-      "fetched_at": "2026-12-29T15:05:50.060663+05:30",
+      "fetched_at": "2026-12-29T23:31:40.270670+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -5673,7 +5673,7 @@
       "metal": "Gold",
       "city": "Muzaffarnagar",
       "url": "https://www.policybazaar.com/gold-rate/muzaffarnagar/",
-      "fetched_at": "2026-12-29T15:05:50.925594+05:30",
+      "fetched_at": "2026-12-29T23:31:40.463969+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -5699,7 +5699,7 @@
       "metal": "Gold",
       "city": "Muzaffarpur",
       "url": "https://www.policybazaar.com/gold-rate/muzaffarpur/",
-      "fetched_at": "2026-12-29T15:05:51.046198+05:30",
+      "fetched_at": "2026-12-29T23:31:40.669902+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -5725,7 +5725,7 @@
       "metal": "Gold",
       "city": "Mysore",
       "url": "https://www.policybazaar.com/gold-rate/mysore/",
-      "fetched_at": "2026-12-29T15:05:51.054703+05:30",
+      "fetched_at": "2026-12-29T23:31:40.670023+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12238.0,
@@ -5751,7 +5751,7 @@
       "metal": "Gold",
       "city": "Nadiad",
       "url": "https://www.policybazaar.com/gold-rate/nadiad/",
-      "fetched_at": "2026-12-29T15:05:52.003524+05:30",
+      "fetched_at": "2026-12-29T23:31:41.958570+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12231.0,
@@ -5777,17 +5777,17 @@
       "metal": "Gold",
       "city": "Nagapattinam",
       "url": "https://www.policybazaar.com/gold-rate/nagapattinam/",
-      "fetched_at": "2026-12-29T15:05:52.586040+05:30",
+      "fetched_at": "2026-12-29T23:31:42.414251+05:30",
       "error": null,
       "data": {
-        "rate24k 1gm": 12122.0,
-        "rate24k 8gm": 96976.0,
-        "rate24k 10gm": 121220.0,
-        "rate24k 12gm": 145464.0,
-        "rate22k 1gm": 11545.0,
-        "rate22k 8gm": 92360.0,
-        "rate22k 10gm": 115450.0,
-        "rate22k 12gm": 138540.0,
+        "rate24k 1gm": 12238.0,
+        "rate24k 8gm": 97904.0,
+        "rate24k 10gm": 122380.0,
+        "rate24k 12gm": 146856.0,
+        "rate22k 1gm": 11655.0,
+        "rate22k 8gm": 93240.0,
+        "rate22k 10gm": 116550.0,
+        "rate22k 12gm": 139860.0,
         "rate18k 1gm": null,
         "rate18k 8gm": null,
         "rate18k 10gm": null,
@@ -5803,7 +5803,7 @@
       "metal": "Gold",
       "city": "Nagercoil",
       "url": "https://www.policybazaar.com/gold-rate/nagercoil/",
-      "fetched_at": "2026-12-29T15:05:52.699449+05:30",
+      "fetched_at": "2026-12-29T23:31:42.598148+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -5829,7 +5829,7 @@
       "metal": "Gold",
       "city": "Nagpur",
       "url": "https://www.policybazaar.com/gold-rate/nagpur/",
-      "fetched_at": "2026-12-29T15:05:52.925954+05:30",
+      "fetched_at": "2026-12-29T23:31:42.958688+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -5855,7 +5855,7 @@
       "metal": "Gold",
       "city": "Nalgonda",
       "url": "https://www.policybazaar.com/gold-rate/nalgonda/",
-      "fetched_at": "2026-12-29T15:05:53.133799+05:30",
+      "fetched_at": "2026-12-29T23:31:43.218077+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -5881,7 +5881,7 @@
       "metal": "Gold",
       "city": "Nandurbar",
       "url": "https://www.policybazaar.com/gold-rate/nandurbar/",
-      "fetched_at": "2026-12-29T15:05:53.769788+05:30",
+      "fetched_at": "2026-12-29T23:31:44.533294+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -5907,7 +5907,7 @@
       "metal": "Gold",
       "city": "Nandyal",
       "url": "https://www.policybazaar.com/gold-rate/nandyal/",
-      "fetched_at": "2026-12-29T15:05:54.306189+05:30",
+      "fetched_at": "2026-12-29T23:31:45.221948+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -5933,7 +5933,7 @@
       "metal": "Gold",
       "city": "Nashik",
       "url": "https://www.policybazaar.com/gold-rate/nashik/",
-      "fetched_at": "2026-12-29T15:05:54.856372+05:30",
+      "fetched_at": "2026-12-29T23:31:45.248648+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -5959,7 +5959,7 @@
       "metal": "Gold",
       "city": "Navsari",
       "url": "https://www.policybazaar.com/gold-rate/navsari/",
-      "fetched_at": "2026-12-29T15:05:54.997779+05:30",
+      "fetched_at": "2026-12-29T23:31:45.256445+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12231.0,
@@ -5985,7 +5985,7 @@
       "metal": "Gold",
       "city": "Neemuch",
       "url": "https://www.policybazaar.com/gold-rate/neemuch/",
-      "fetched_at": "2026-12-29T15:05:55.036580+05:30",
+      "fetched_at": "2026-12-29T23:31:46.311086+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -6011,7 +6011,7 @@
       "metal": "Gold",
       "city": "Nellore",
       "url": "https://www.policybazaar.com/gold-rate/nellore/",
-      "fetched_at": "2026-12-29T15:05:55.956097+05:30",
+      "fetched_at": "2026-12-29T23:31:46.712587+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -6037,7 +6037,7 @@
       "metal": "Gold",
       "city": "Neyveli",
       "url": "https://www.policybazaar.com/gold-rate/neyveli/",
-      "fetched_at": "2026-12-29T15:05:56.633478+05:30",
+      "fetched_at": "2026-12-29T23:31:46.868559+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -6063,7 +6063,7 @@
       "metal": "Gold",
       "city": "Nizamabad",
       "url": "https://www.policybazaar.com/gold-rate/nizamabad/",
-      "fetched_at": "2026-12-29T15:05:56.789820+05:30",
+      "fetched_at": "2026-12-29T23:31:47.683222+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -6089,7 +6089,7 @@
       "metal": "Gold",
       "city": "Noida",
       "url": "https://www.policybazaar.com/gold-rate/noida/",
-      "fetched_at": "2026-12-29T15:05:57.207719+05:30",
+      "fetched_at": "2026-12-29T23:31:48.195813+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -6115,7 +6115,7 @@
       "metal": "Gold",
       "city": "Ongole",
       "url": "https://www.policybazaar.com/gold-rate/ongole/",
-      "fetched_at": "2026-12-29T15:05:57.631574+05:30",
+      "fetched_at": "2026-12-29T23:31:48.635897+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -6141,7 +6141,7 @@
       "metal": "Gold",
       "city": "Osmanabad",
       "url": "https://www.policybazaar.com/gold-rate/osmanabad/",
-      "fetched_at": "2026-12-29T15:05:57.961939+05:30",
+      "fetched_at": "2026-12-29T23:31:48.901094+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -6167,7 +6167,7 @@
       "metal": "Gold",
       "city": "Palanpur",
       "url": "https://www.policybazaar.com/gold-rate/palanpur/",
-      "fetched_at": "2026-12-29T15:05:59.423533+05:30",
+      "fetched_at": "2026-12-29T23:31:49.444028+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12231.0,
@@ -6193,7 +6193,7 @@
       "metal": "Gold",
       "city": "Palwal",
       "url": "https://www.policybazaar.com/gold-rate/palwal/",
-      "fetched_at": "2026-12-29T15:05:59.649899+05:30",
+      "fetched_at": "2026-12-29T23:31:49.664583+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -6219,7 +6219,7 @@
       "metal": "Gold",
       "city": "Panchkula",
       "url": "https://www.policybazaar.com/gold-rate/panchkula/",
-      "fetched_at": "2026-12-29T15:06:00.415172+05:30",
+      "fetched_at": "2026-12-29T23:31:50.147936+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -6245,7 +6245,7 @@
       "metal": "Gold",
       "city": "Panipat",
       "url": "https://www.policybazaar.com/gold-rate/panipat/",
-      "fetched_at": "2026-12-29T15:06:00.461638+05:30",
+      "fetched_at": "2026-12-29T23:31:50.695883+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -6271,7 +6271,7 @@
       "metal": "Gold",
       "city": "Panvel",
       "url": "https://www.policybazaar.com/gold-rate/panvel/",
-      "fetched_at": "2026-12-29T15:06:01.356999+05:30",
+      "fetched_at": "2026-12-29T23:31:51.237699+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -6297,7 +6297,7 @@
       "metal": "Gold",
       "city": "Parbhani",
       "url": "https://www.policybazaar.com/gold-rate/parbhani/",
-      "fetched_at": "2026-12-29T15:06:01.567251+05:30",
+      "fetched_at": "2026-12-29T23:31:51.318865+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -6323,7 +6323,7 @@
       "metal": "Gold",
       "city": "Patan",
       "url": "https://www.policybazaar.com/gold-rate/patan/",
-      "fetched_at": "2026-12-29T15:06:01.758872+05:30",
+      "fetched_at": "2026-12-29T23:31:52.256410+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12231.0,
@@ -6349,7 +6349,7 @@
       "metal": "Gold",
       "city": "Pathankot",
       "url": "https://www.policybazaar.com/gold-rate/pathankot/",
-      "fetched_at": "2026-12-29T15:06:02.020595+05:30",
+      "fetched_at": "2026-12-29T23:31:53.094926+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -6375,7 +6375,7 @@
       "metal": "Gold",
       "city": "Patiala",
       "url": "https://www.policybazaar.com/gold-rate/patiala/",
-      "fetched_at": "2026-12-29T15:06:03.195669+05:30",
+      "fetched_at": "2026-12-29T23:31:53.190291+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -6401,7 +6401,7 @@
       "metal": "Gold",
       "city": "Patna",
       "url": "https://www.policybazaar.com/gold-rate/patna/",
-      "fetched_at": "2026-12-29T15:06:03.251848+05:30",
+      "fetched_at": "2026-12-29T23:31:53.317492+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -6427,7 +6427,7 @@
       "metal": "Gold",
       "city": "Porbandar",
       "url": "https://www.policybazaar.com/gold-rate/porbandar/",
-      "fetched_at": "2026-12-29T15:06:03.827884+05:30",
+      "fetched_at": "2026-12-29T23:31:53.353304+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12231.0,
@@ -6453,7 +6453,7 @@
       "metal": "Gold",
       "city": "Proddatur",
       "url": "https://www.policybazaar.com/gold-rate/proddatur/",
-      "fetched_at": "2026-12-29T15:06:04.511498+05:30",
+      "fetched_at": "2026-12-29T23:31:54.737516+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -6479,7 +6479,7 @@
       "metal": "Gold",
       "city": "Pudukkottai",
       "url": "https://www.policybazaar.com/gold-rate/pudukkottai/",
-      "fetched_at": "2026-12-29T15:06:05.181232+05:30",
+      "fetched_at": "2026-12-29T23:31:55.077605+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -6505,7 +6505,7 @@
       "metal": "Gold",
       "city": "Pune",
       "url": "https://www.policybazaar.com/gold-rate/pune/",
-      "fetched_at": "2026-12-29T15:06:05.284084+05:30",
+      "fetched_at": "2026-12-29T23:31:55.435482+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -6531,7 +6531,7 @@
       "metal": "Gold",
       "city": "Puri",
       "url": "https://www.policybazaar.com/gold-rate/puri/",
-      "fetched_at": "2026-12-29T15:06:05.485641+05:30",
+      "fetched_at": "2026-12-29T23:31:55.586875+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -6557,7 +6557,7 @@
       "metal": "Gold",
       "city": "Purnia",
       "url": "https://www.policybazaar.com/gold-rate/purnia/",
-      "fetched_at": "2026-12-29T15:06:05.575050+05:30",
+      "fetched_at": "2026-12-29T23:31:56.838225+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -6583,7 +6583,7 @@
       "metal": "Gold",
       "city": "Raichur",
       "url": "https://www.policybazaar.com/gold-rate/raichur/",
-      "fetched_at": "2026-12-29T15:06:06.651643+05:30",
+      "fetched_at": "2026-12-29T23:31:57.363658+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12238.0,
@@ -6609,7 +6609,7 @@
       "metal": "Gold",
       "city": "Raiganj",
       "url": "https://www.policybazaar.com/gold-rate/raiganj/",
-      "fetched_at": "2026-12-29T15:06:07.442381+05:30",
+      "fetched_at": "2026-12-29T23:31:57.367224+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -6635,7 +6635,7 @@
       "metal": "Gold",
       "city": "Raigarh",
       "url": "https://www.policybazaar.com/gold-rate/raigarh/",
-      "fetched_at": "2026-12-29T15:06:07.509336+05:30",
+      "fetched_at": "2026-12-29T23:31:57.617472+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -6661,7 +6661,7 @@
       "metal": "Gold",
       "city": "Raipur",
       "url": "https://www.policybazaar.com/gold-rate/raipur/",
-      "fetched_at": "2026-12-29T15:06:07.753924+05:30",
+      "fetched_at": "2026-12-29T23:31:58.395553+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -6687,7 +6687,7 @@
       "metal": "Gold",
       "city": "Rajahmundry",
       "url": "https://www.policybazaar.com/gold-rate/rajahmundry/",
-      "fetched_at": "2026-12-29T15:06:08.547882+05:30",
+      "fetched_at": "2026-12-29T23:31:58.565622+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -6713,7 +6713,7 @@
       "metal": "Gold",
       "city": "Rajapalayam",
       "url": "https://www.policybazaar.com/gold-rate/rajapalayam/",
-      "fetched_at": "2026-12-29T15:06:08.826280+05:30",
+      "fetched_at": "2026-12-29T23:31:59.044743+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -6739,7 +6739,7 @@
       "metal": "Gold",
       "city": "Rajkot",
       "url": "https://www.policybazaar.com/gold-rate/rajkot/",
-      "fetched_at": "2026-12-29T15:06:09.276094+05:30",
+      "fetched_at": "2026-12-29T23:31:59.954538+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12231.0,
@@ -6765,7 +6765,7 @@
       "metal": "Gold",
       "city": "Rajnandgaon",
       "url": "https://www.policybazaar.com/gold-rate/rajnandgaon/",
-      "fetched_at": "2026-12-29T15:06:09.763526+05:30",
+      "fetched_at": "2026-12-29T23:32:00.560888+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -6791,7 +6791,7 @@
       "metal": "Gold",
       "city": "Ramagundam",
       "url": "https://www.policybazaar.com/gold-rate/ramagundam/",
-      "fetched_at": "2026-12-29T15:06:09.942415+05:30",
+      "fetched_at": "2026-12-29T23:32:00.633016+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -6817,7 +6817,7 @@
       "metal": "Gold",
       "city": "Rampur",
       "url": "https://www.policybazaar.com/gold-rate/rampur/",
-      "fetched_at": "2026-12-29T15:06:10.373655+05:30",
+      "fetched_at": "2026-12-29T23:32:00.681567+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -6843,7 +6843,7 @@
       "metal": "Gold",
       "city": "Ranchi",
       "url": "https://www.policybazaar.com/gold-rate/ranchi/",
-      "fetched_at": "2026-12-29T15:06:10.601968+05:30",
+      "fetched_at": "2026-12-29T23:32:01.158279+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -6869,7 +6869,7 @@
       "metal": "Gold",
       "city": "Ratlam",
       "url": "https://www.policybazaar.com/gold-rate/ratlam/",
-      "fetched_at": "2026-12-29T15:06:11.806814+05:30",
+      "fetched_at": "2026-12-29T23:32:02.837670+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -6895,7 +6895,7 @@
       "metal": "Gold",
       "city": "Rewa",
       "url": "https://www.policybazaar.com/gold-rate/rewa/",
-      "fetched_at": "2026-12-29T15:06:11.947739+05:30",
+      "fetched_at": "2026-12-29T23:32:02.860532+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -6921,7 +6921,7 @@
       "metal": "Gold",
       "city": "Rewari",
       "url": "https://www.policybazaar.com/gold-rate/rewari/",
-      "fetched_at": "2026-12-29T15:06:12.752762+05:30",
+      "fetched_at": "2026-12-29T23:32:02.928934+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -6947,7 +6947,7 @@
       "metal": "Gold",
       "city": "Rohtak",
       "url": "https://www.policybazaar.com/gold-rate/rohtak/",
-      "fetched_at": "2026-12-29T15:06:12.916123+05:30",
+      "fetched_at": "2026-12-29T23:32:03.279984+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -6973,7 +6973,7 @@
       "metal": "Gold",
       "city": "Roorkee",
       "url": "https://www.policybazaar.com/gold-rate/roorkee/",
-      "fetched_at": "2026-12-29T15:06:13.501309+05:30",
+      "fetched_at": "2026-12-29T23:32:04.773266+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -6999,7 +6999,7 @@
       "metal": "Gold",
       "city": "Sagar",
       "url": "https://www.policybazaar.com/gold-rate/sagar/",
-      "fetched_at": "2026-12-29T15:06:13.551917+05:30",
+      "fetched_at": "2026-12-29T23:32:04.805981+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -7025,7 +7025,7 @@
       "metal": "Gold",
       "city": "Saharanpur",
       "url": "https://www.policybazaar.com/gold-rate/saharanpur/",
-      "fetched_at": "2026-12-29T15:06:14.403177+05:30",
+      "fetched_at": "2026-12-29T23:32:04.997038+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -7051,7 +7051,7 @@
       "metal": "Gold",
       "city": "Salem",
       "url": "https://www.policybazaar.com/gold-rate/salem/",
-      "fetched_at": "2026-12-29T15:06:14.962991+05:30",
+      "fetched_at": "2026-12-29T23:32:05.313832+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -7077,7 +7077,7 @@
       "metal": "Gold",
       "city": "Sambalpur",
       "url": "https://www.policybazaar.com/gold-rate/sambalpur/",
-      "fetched_at": "2026-12-29T15:06:15.922848+05:30",
+      "fetched_at": "2026-12-29T23:32:06.198131+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -7103,7 +7103,7 @@
       "metal": "Gold",
       "city": "Satara",
       "url": "https://www.policybazaar.com/gold-rate/satara/",
-      "fetched_at": "2026-12-29T15:06:15.933227+05:30",
+      "fetched_at": "2026-12-29T23:32:06.222923+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -7129,7 +7129,7 @@
       "metal": "Gold",
       "city": "Satna",
       "url": "https://www.policybazaar.com/gold-rate/satna/",
-      "fetched_at": "2026-12-29T15:06:16.539459+05:30",
+      "fetched_at": "2026-12-29T23:32:06.582151+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -7155,7 +7155,7 @@
       "metal": "Gold",
       "city": "Seoni",
       "url": "https://www.policybazaar.com/gold-rate/seoni/",
-      "fetched_at": "2026-12-29T15:06:16.782628+05:30",
+      "fetched_at": "2026-12-29T23:32:07.030242+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -7181,7 +7181,7 @@
       "metal": "Gold",
       "city": "Shillong",
       "url": "https://www.policybazaar.com/gold-rate/shillong/",
-      "fetched_at": "2026-12-29T15:06:18.018467+05:30",
+      "fetched_at": "2026-12-29T23:32:08.054185+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -7207,7 +7207,7 @@
       "metal": "Gold",
       "city": "Shimla",
       "url": "https://www.policybazaar.com/gold-rate/shimla/",
-      "fetched_at": "2026-12-29T15:06:18.171094+05:30",
+      "fetched_at": "2026-12-29T23:32:08.189807+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -7233,7 +7233,7 @@
       "metal": "Gold",
       "city": "Shimoga",
       "url": "https://www.policybazaar.com/gold-rate/shimoga/",
-      "fetched_at": "2026-12-29T15:06:18.582922+05:30",
+      "fetched_at": "2026-12-29T23:32:08.298565+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12238.0,
@@ -7259,7 +7259,7 @@
       "metal": "Gold",
       "city": "Sikar",
       "url": "https://www.policybazaar.com/gold-rate/sikar/",
-      "fetched_at": "2026-12-29T15:06:18.774255+05:30",
+      "fetched_at": "2026-12-29T23:32:08.732886+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12231.0,
@@ -7285,7 +7285,7 @@
       "metal": "Gold",
       "city": "Silchar",
       "url": "https://www.policybazaar.com/gold-rate/silchar/",
-      "fetched_at": "2026-12-29T15:06:19.032612+05:30",
+      "fetched_at": "2026-12-29T23:32:09.323212+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -7311,7 +7311,7 @@
       "metal": "Gold",
       "city": "Siliguri",
       "url": "https://www.policybazaar.com/gold-rate/siliguri/",
-      "fetched_at": "2026-12-29T15:06:19.861104+05:30",
+      "fetched_at": "2026-12-29T23:32:09.452645+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -7337,7 +7337,7 @@
       "metal": "Gold",
       "city": "Singrauli",
       "url": "https://www.policybazaar.com/gold-rate/singrauli/",
-      "fetched_at": "2026-12-29T15:06:20.354329+05:30",
+      "fetched_at": "2026-12-29T23:32:10.389409+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -7363,7 +7363,7 @@
       "metal": "Gold",
       "city": "Sirsa",
       "url": "https://www.policybazaar.com/gold-rate/sirsa/",
-      "fetched_at": "2026-12-29T15:06:20.860549+05:30",
+      "fetched_at": "2026-12-29T23:32:10.470658+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -7389,7 +7389,7 @@
       "metal": "Gold",
       "city": "Solapur",
       "url": "https://www.policybazaar.com/gold-rate/solapur/",
-      "fetched_at": "2026-12-29T15:06:20.907033+05:30",
+      "fetched_at": "2026-12-29T23:32:11.523067+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -7415,7 +7415,7 @@
       "metal": "Gold",
       "city": "Srikakulam",
       "url": "https://www.policybazaar.com/gold-rate/srikakulam/",
-      "fetched_at": "2026-12-29T15:06:21.492123+05:30",
+      "fetched_at": "2026-12-29T23:32:11.854708+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -7441,7 +7441,7 @@
       "metal": "Gold",
       "city": "Srinagar",
       "url": "https://www.policybazaar.com/gold-rate/srinagar/",
-      "fetched_at": "2026-12-29T15:06:21.523436+05:30",
+      "fetched_at": "2026-12-29T23:32:12.687762+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -7467,7 +7467,7 @@
       "metal": "Gold",
       "city": "Surat",
       "url": "https://www.policybazaar.com/gold-rate/surat/",
-      "fetched_at": "2026-12-29T15:06:21.864309+05:30",
+      "fetched_at": "2026-12-29T23:32:12.977224+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12231.0,
@@ -7493,7 +7493,7 @@
       "metal": "Gold",
       "city": "Suryapet",
       "url": "https://www.policybazaar.com/gold-rate/suryapet/",
-      "fetched_at": "2026-12-29T15:06:22.522763+05:30",
+      "fetched_at": "2026-12-29T23:32:13.987742+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -7519,7 +7519,7 @@
       "metal": "Gold",
       "city": "Tadepalligudem",
       "url": "https://www.policybazaar.com/gold-rate/tadepalligudem/",
-      "fetched_at": "2026-12-29T15:06:22.987647+05:30",
+      "fetched_at": "2026-12-29T23:32:14.505130+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -7545,7 +7545,7 @@
       "metal": "Gold",
       "city": "Tenali",
       "url": "https://www.policybazaar.com/gold-rate/tenali/",
-      "fetched_at": "2026-12-29T15:06:23.242057+05:30",
+      "fetched_at": "2026-12-29T23:32:15.096357+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -7571,7 +7571,7 @@
       "metal": "Gold",
       "city": "Thane",
       "url": "https://www.policybazaar.com/gold-rate/thane/",
-      "fetched_at": "2026-12-29T15:06:23.908640+05:30",
+      "fetched_at": "2026-12-29T23:32:16.277041+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -7597,7 +7597,7 @@
       "metal": "Gold",
       "city": "Thanjavur",
       "url": "https://www.policybazaar.com/gold-rate/thanjavur/",
-      "fetched_at": "2026-12-29T15:06:24.590070+05:30",
+      "fetched_at": "2026-12-29T23:32:16.559604+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -7623,7 +7623,7 @@
       "metal": "Gold",
       "city": "Thrissur",
       "url": "https://www.policybazaar.com/gold-rate/thrissur/",
-      "fetched_at": "2026-12-29T15:06:24.604158+05:30",
+      "fetched_at": "2026-12-29T23:32:16.626871+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -7649,7 +7649,7 @@
       "metal": "Gold",
       "city": "Tirunelveli",
       "url": "https://www.policybazaar.com/gold-rate/tirunelveli/",
-      "fetched_at": "2026-12-29T15:06:24.942377+05:30",
+      "fetched_at": "2026-12-29T23:32:17.408291+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -7675,7 +7675,7 @@
       "metal": "Gold",
       "city": "Tirupati",
       "url": "https://www.policybazaar.com/gold-rate/tirupati/",
-      "fetched_at": "2026-12-29T15:06:25.115670+05:30",
+      "fetched_at": "2026-12-29T23:32:17.950956+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -7701,7 +7701,7 @@
       "metal": "Gold",
       "city": "Tiruppur",
       "url": "https://www.policybazaar.com/gold-rate/tiruppur/",
-      "fetched_at": "2026-12-29T15:06:26.257608+05:30",
+      "fetched_at": "2026-12-29T23:32:18.222282+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -7727,7 +7727,7 @@
       "metal": "Gold",
       "city": "Tiruvannamalai",
       "url": "https://www.policybazaar.com/gold-rate/tiruvannamalai/",
-      "fetched_at": "2026-12-29T15:06:26.331422+05:30",
+      "fetched_at": "2026-12-29T23:32:18.506219+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -7753,7 +7753,7 @@
       "metal": "Gold",
       "city": "Udaipur",
       "url": "https://www.policybazaar.com/gold-rate/udaipur/",
-      "fetched_at": "2026-12-29T15:06:27.030495+05:30",
+      "fetched_at": "2026-12-29T23:32:19.925845+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12231.0,
@@ -7779,7 +7779,7 @@
       "metal": "Gold",
       "city": "Udgir",
       "url": "https://www.policybazaar.com/gold-rate/udgir/",
-      "fetched_at": "2026-12-29T15:06:27.409816+05:30",
+      "fetched_at": "2026-12-29T23:32:20.078680+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12290.0,
@@ -7805,7 +7805,7 @@
       "metal": "Gold",
       "city": "Udupi",
       "url": "https://www.policybazaar.com/gold-rate/udupi/",
-      "fetched_at": "2026-12-29T15:06:28.392006+05:30",
+      "fetched_at": "2026-12-29T23:32:20.330203+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12238.0,
@@ -7831,7 +7831,7 @@
       "metal": "Gold",
       "city": "Ujjain",
       "url": "https://www.policybazaar.com/gold-rate/ujjain/",
-      "fetched_at": "2026-12-29T15:06:28.810630+05:30",
+      "fetched_at": "2026-12-29T23:32:21.080268+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -7857,7 +7857,7 @@
       "metal": "Gold",
       "city": "Ulhasnagar",
       "url": "https://www.policybazaar.com/gold-rate/ulhasnagar/",
-      "fetched_at": "2026-12-29T15:06:29.034683+05:30",
+      "fetched_at": "2026-12-29T23:32:21.548429+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -7883,7 +7883,7 @@
       "metal": "Gold",
       "city": "Vadodara",
       "url": "https://www.policybazaar.com/gold-rate/vadodara/",
-      "fetched_at": "2026-12-29T15:06:29.833853+05:30",
+      "fetched_at": "2026-12-29T23:32:21.923082+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12231.0,
@@ -7909,7 +7909,7 @@
       "metal": "Gold",
       "city": "Valsad",
       "url": "https://www.policybazaar.com/gold-rate/valsad/",
-      "fetched_at": "2026-12-29T15:06:30.128453+05:30",
+      "fetched_at": "2026-12-29T23:32:22.786162+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12231.0,
@@ -7935,7 +7935,7 @@
       "metal": "Gold",
       "city": "Varanasi",
       "url": "https://www.policybazaar.com/gold-rate/varanasi/",
-      "fetched_at": "2026-12-29T15:06:30.616360+05:30",
+      "fetched_at": "2026-12-29T23:32:23.008435+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -7961,7 +7961,7 @@
       "metal": "Gold",
       "city": "Vellore",
       "url": "https://www.policybazaar.com/gold-rate/vellore/",
-      "fetched_at": "2026-12-29T15:06:31.332186+05:30",
+      "fetched_at": "2026-12-29T23:32:23.438980+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -7987,7 +7987,7 @@
       "metal": "Gold",
       "city": "Vidisha",
       "url": "https://www.policybazaar.com/gold-rate/vidisha/",
-      "fetched_at": "2026-12-29T15:06:31.560069+05:30",
+      "fetched_at": "2026-12-29T23:32:23.650233+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -8013,7 +8013,7 @@
       "metal": "Gold",
       "city": "Vijayawada",
       "url": "https://www.policybazaar.com/gold-rate/vijayawada/",
-      "fetched_at": "2026-12-29T15:06:32.543395+05:30",
+      "fetched_at": "2026-12-29T23:32:24.770503+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -8039,7 +8039,7 @@
       "metal": "Gold",
       "city": "Visakhapatnam",
       "url": "https://www.policybazaar.com/gold-rate/visakhapatnam/",
-      "fetched_at": "2026-12-29T15:06:32.626955+05:30",
+      "fetched_at": "2026-12-29T23:32:24.924368+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -8065,7 +8065,7 @@
       "metal": "Gold",
       "city": "Vizianagaram",
       "url": "https://www.policybazaar.com/gold-rate/vizianagaram/",
-      "fetched_at": "2026-12-29T15:06:32.913136+05:30",
+      "fetched_at": "2026-12-29T23:32:25.545525+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -8091,7 +8091,7 @@
       "metal": "Gold",
       "city": "Warangal",
       "url": "https://www.policybazaar.com/gold-rate/warangal/",
-      "fetched_at": "2026-12-29T15:06:33.290717+05:30",
+      "fetched_at": "2026-12-29T23:32:25.833715+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -8117,7 +8117,7 @@
       "metal": "Gold",
       "city": "Wardha",
       "url": "https://www.policybazaar.com/gold-rate/wardha/",
-      "fetched_at": "2026-12-29T15:06:34.090540+05:30",
+      "fetched_at": "2026-12-29T23:32:26.724018+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -8143,7 +8143,7 @@
       "metal": "Gold",
       "city": "Yavatmal",
       "url": "https://www.policybazaar.com/gold-rate/yavatmal/",
-      "fetched_at": "2026-12-29T15:06:34.743998+05:30",
+      "fetched_at": "2026-12-29T23:32:26.902539+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -8169,7 +8169,7 @@
       "metal": "Gold",
       "city": "Haryana",
       "url": "https://www.policybazaar.com/gold-rate/haryana/",
-      "fetched_at": "2026-12-29T15:06:34.882129+05:30",
+      "fetched_at": "2026-12-29T23:32:27.061905+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -8195,7 +8195,7 @@
       "metal": "Gold",
       "city": "Andhra Pradesh",
       "url": "https://www.policybazaar.com/gold-rate/andhra-pradesh/",
-      "fetched_at": "2026-12-29T15:06:35.256620+05:30",
+      "fetched_at": "2026-12-29T23:32:27.393360+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -8221,7 +8221,7 @@
       "metal": "Gold",
       "city": "Odisha",
       "url": "https://www.policybazaar.com/gold-rate/odisha/",
-      "fetched_at": "2026-12-29T15:06:35.447076+05:30",
+      "fetched_at": "2026-12-29T23:32:27.903618+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -8247,7 +8247,7 @@
       "metal": "Gold",
       "city": "Maharashtra",
       "url": "https://www.policybazaar.com/gold-rate/maharashtra/",
-      "fetched_at": "2026-12-29T15:06:35.745624+05:30",
+      "fetched_at": "2026-12-29T23:32:28.397192+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -8273,7 +8273,7 @@
       "metal": "Gold",
       "city": "Rajasthan",
       "url": "https://www.policybazaar.com/gold-rate/rajasthan/",
-      "fetched_at": "2026-12-29T15:06:36.247499+05:30",
+      "fetched_at": "2026-12-29T23:32:29.268762+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12231.0,
@@ -8299,7 +8299,7 @@
       "metal": "Gold",
       "city": "Bihar",
       "url": "https://www.policybazaar.com/gold-rate/bihar/",
-      "fetched_at": "2026-12-29T15:06:37.337320+05:30",
+      "fetched_at": "2026-12-29T23:32:29.280115+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -8325,7 +8325,7 @@
       "metal": "Gold",
       "city": "Himachal Pradesh",
       "url": "https://www.policybazaar.com/gold-rate/himachal-pradesh/",
-      "fetched_at": "2026-12-29T15:06:37.441655+05:30",
+      "fetched_at": "2026-12-29T23:32:29.487407+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -8351,7 +8351,7 @@
       "metal": "Gold",
       "city": "Telangana",
       "url": "https://www.policybazaar.com/gold-rate/telangana/",
-      "fetched_at": "2026-12-29T15:06:37.525577+05:30",
+      "fetched_at": "2026-12-29T23:32:29.929366+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -8377,7 +8377,7 @@
       "metal": "Gold",
       "city": "West Bengal",
       "url": "https://www.policybazaar.com/gold-rate/west-bengal/",
-      "fetched_at": "2026-12-29T15:06:38.676921+05:30",
+      "fetched_at": "2026-12-29T23:32:31.149254+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -8403,7 +8403,7 @@
       "metal": "Gold",
       "city": "Jharkhand",
       "url": "https://www.policybazaar.com/gold-rate/jharkhand/",
-      "fetched_at": "2026-12-29T15:06:38.750432+05:30",
+      "fetched_at": "2026-12-29T23:32:31.193087+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -8429,7 +8429,7 @@
       "metal": "Gold",
       "city": "Assam",
       "url": "https://www.policybazaar.com/gold-rate/assam/",
-      "fetched_at": "2026-12-29T15:06:38.796609+05:30",
+      "fetched_at": "2026-12-29T23:32:31.227388+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -8455,7 +8455,7 @@
       "metal": "Gold",
       "city": "Uttar Pradesh",
       "url": "https://www.policybazaar.com/gold-rate/uttar-pradesh/",
-      "fetched_at": "2026-12-29T15:06:39.084088+05:30",
+      "fetched_at": "2026-12-29T23:32:31.842636+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -8481,7 +8481,7 @@
       "metal": "Gold",
       "city": "Uttarakhand",
       "url": "https://www.policybazaar.com/gold-rate/uttarakhand/",
-      "fetched_at": "2026-12-29T15:06:40.016307+05:30",
+      "fetched_at": "2026-12-29T23:32:32.536983+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12227.0,
@@ -8507,7 +8507,7 @@
       "metal": "Gold",
       "city": "Tamil Nadu",
       "url": "https://www.policybazaar.com/gold-rate/tamil-nadu/",
-      "fetched_at": "2026-12-29T15:06:40.296287+05:30",
+      "fetched_at": "2026-12-29T23:32:33.402207+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12122.0,
@@ -8533,7 +8533,7 @@
       "metal": "Gold",
       "city": "Chhattisgarh",
       "url": "https://www.policybazaar.com/gold-rate/chhattisgarh/",
-      "fetched_at": "2026-12-29T15:06:40.698241+05:30",
+      "fetched_at": "2026-12-29T23:32:33.411924+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -8559,7 +8559,7 @@
       "metal": "Gold",
       "city": "Tripura",
       "url": "https://www.policybazaar.com/gold-rate/tripura/",
-      "fetched_at": "2026-12-29T15:06:41.466084+05:30",
+      "fetched_at": "2026-12-29T23:32:33.888728+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -8585,7 +8585,7 @@
       "metal": "Gold",
       "city": "Madhya Pradesh",
       "url": "https://www.policybazaar.com/gold-rate/madhya-pradesh/",
-      "fetched_at": "2026-12-29T15:06:42.058514+05:30",
+      "fetched_at": "2026-12-29T23:32:34.445474+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12175.0,
@@ -8611,7 +8611,7 @@
       "metal": "Gold",
       "city": "Sikkim",
       "url": "https://www.policybazaar.com/gold-rate/sikkim/",
-      "fetched_at": "2026-12-29T15:06:42.507312+05:30",
+      "fetched_at": "2026-12-29T23:32:34.961925+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -8637,7 +8637,7 @@
       "metal": "Gold",
       "city": "Manipur",
       "url": "https://www.policybazaar.com/gold-rate/manipur/",
-      "fetched_at": "2026-12-29T15:06:42.648146+05:30",
+      "fetched_at": "2026-12-29T23:32:35.026161+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -8663,7 +8663,7 @@
       "metal": "Gold",
       "city": "Arunachal Pradesh",
       "url": "https://www.policybazaar.com/gold-rate/arunachal-pradesh/",
-      "fetched_at": "2026-12-29T15:06:43.220684+05:30",
+      "fetched_at": "2026-12-29T23:32:35.621803+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 4343.0,
@@ -8689,7 +8689,7 @@
       "metal": "Gold",
       "city": "Nagaland",
       "url": "https://www.policybazaar.com/gold-rate/nagaland/",
-      "fetched_at": "2026-12-29T15:06:44.051889+05:30",
+      "fetched_at": "2026-12-29T23:32:36.454487+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -8715,7 +8715,7 @@
       "metal": "Gold",
       "city": "Meghalaya",
       "url": "https://www.policybazaar.com/gold-rate/meghalaya/",
-      "fetched_at": "2026-12-29T15:06:44.137643+05:30",
+      "fetched_at": "2026-12-29T23:32:36.472822+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
@@ -8741,7 +8741,7 @@
       "metal": "Gold",
       "city": "Mizoram",
       "url": "https://www.policybazaar.com/gold-rate/mizoram/",
-      "fetched_at": "2026-12-29T15:06:44.764042+05:30",
+      "fetched_at": "2026-12-29T23:32:36.759828+05:30",
       "error": null,
       "data": {
         "rate24k 1gm": 12280.0,
